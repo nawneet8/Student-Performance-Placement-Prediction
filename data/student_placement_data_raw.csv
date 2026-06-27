@@ -1,0 +1,1516 @@
+Student_ID,Student_Name,Age,Gender,Branch,CGPA,Attendance,Skill_Score,Projects,Internships,Certifications,Aptitude_Score,Communication_Score,Placement_Status
+S1052,Kavya Verma,21,Female,Mechanical,7.0,67.74,73%,3,0,0,68,58,Not Placed
+S1169,Ananya Gupta,22,Female,Electronics & Communication,8.53,71.48,86.0,4,0,0,91,63,Not Placed
+S2469,Sneha Kumar,21,Female,Electronics & Communication,8.09,78.37,76.0,5,0,3,81,55,Placed
+S1927,Aditi Singh,21,Female,Information Technology,7.28,66.99,65.0,2,0,1,89,86,Not Placed
+S1423,Ishika Chatterjee,20,Female,Computer Science,6.61,53.49,73.0,1,0,1,62,69,Placed
+S2091,Vihaan Verma,21,Male,Computer Science,7.22,73.87,91.0,2,0,2,76,60,Placed
+S1586,Diya Sharma,20,Female,Electronics & Communication,6.02,69.17,51.0,2,0,2,62,76,Not Placed
+S1221,Arjun Verma,22,Male,Electronics & Communication,7.35,71.21,30.0,1,1,1,62,52,Not Placed
+S2468,Ira Chatterjee,22,Female,Computer Science,8.98,87.01,95.0,5,0,0,99,92,Placed
+S2441,Rohan Reddy,21,Male,Mechanical,10.0,88.71,100.0,4,0,1,79,70,Placed
+S2147,Nikhil Mishra,20,Male,Mechanical,9.13,78.27,81.0,5,0,0,78,62,Placed
+S1050,Neha Verma,20,Female,Computer Science,,, 71 ,1,1,1,87,57,Placed
+S1536,Ananya Nair,22,Female,Computer Science,8.73,82.57,100.0,3,0,2,61,49,Placed
+S1176,Diya Nair,19,Female,Information Technology,7.56,58.82,85.0,2,2,0,55,61,Placed
+S2076,Ishika Sharma,21,Female,Mechanical,6.4,64.78,70.0,4,1,0,44,61,Not Placed
+S1406,Ishaan Chatterjee,21,Male,Electronics & Communication,6.8,61.05,78.0,4,1,1,73,46,Not Placed
+S1847,Arav Mishra,23,Male,Civil,8.33,81.12,63.0,4,1,1,66,57,Placed
+S1599,Pranav Mehra,20,Male,Electronics & Communication,7.16,57.7,61.0,5,0,2,68,88,Placed
+S2494,Aarav Nair,22,Male,Computer Science,7.59,79.84,67.0,2,0,3,78,66,Placed
+S1939,Arav Rao,21,Male,Computer Science,5.84,78.18,58.0,0,0,0,56,52,Not Placed
+S2486,Aniket Mishra,21,Male,Information Technology,8.02,74.39,98.0,1,1,0,64,48,Placed
+S1204,Ananya Singh,21,Female,Information Technology,8.25,78.5,50.0,2,0,1,76,58,Placed
+S2035,Vihaan Mehra,22,Male,Electronics & Communication,9.34,92.29,78.0,3,1,0,83,54,Placed
+S1298,Vikram Choudhury,21,Male,Mechanical,7.7,86.81,55.0,2,2,2,54,64,Placed
+S1454,Sneha Mehra,21,Female,Computer Science,7.31,83.18,75.0,3,0,1,60,60,Placed
+S1368,Sneha Verma,22,Female,Computer Science,6.0,51.71,63.0,3,0,0,64,75,Not Placed
+S1942,Diya Singh,20,Female,Electronics & Communication,6.94,72.61,62.0,2,2,0,52,64,Not Placed
+S1238,Aarav Choudhury,21,Male,Mechanical,9.04,81.57,86.0,2,0,0,70,54,Placed
+S2165,Kavya Choudhury,21,Female,Information Technology,7.4,65.57,67.0,1,0,0,92,65,Placed
+S1678,Diya Mehra,21,Female,Information Technology,7.62,66.21,100.0,5,1,2,61,79,Placed
+S1124,Aditya Chatterjee,23,Male,Computer Science,7.51,88.87,81.0,3,0,1,61,54,Placed
+S1707,Aniket Chatterjee,21,Male,Computer Science,6.13,73.16,65.0,0,2,1,36,74,Placed
+S1603,Rahul Reddy,19,Male,Civil,7.81,,55.0,5,0,1,93,98,Placed
+S1463,Aarav Mishra,21,Male,Computer Science,6.64,76.42,63.0,4,1,2,49,55,Placed
+S1911,Arav Choudhury,21,Male,Computer Science,7.25,70.77,90.0,3,0,0,77,70,Placed
+S2342,Pooja Reddy,21,Female,Information Technology,6.41,77.8,39.0,2,1,2,71,68,Placed
+S2297,Vikram Mishra,22,Male,Computer Science,7.48,68.36,89.0,1,0,0,65,69,Not Placed
+S1077,Rohan Chatterjee,21,Male,Electronics & Communication,,82.3, 59 ,5,0,0,59,64,Placed
+S2170,Kavya Singh,22,Female,Electronics & Communication,7.25,77.76,56.0,3,0,0,97,60,Placed
+S2135,Nikhil Sen,22,Male,Computer Science,7.55,100.0,77.0,5,0,2,56,59,Placed
+S1487,Pooja Mehra,20,Female,Computer Science,6.57,74.79,81.0,1,1,0,50,60,Placed
+S1462,Sanya Joshi,23,Female,Computer Science,7.04,77.74,73.0,4,2,0,52,72,Not Placed
+S2336,Meera Chatterjee,21,Female,Electronics & Communication,7.55,70.28,72.0,3,0,0,71,81,Placed
+S2312,Aditya Das,22,Male,Electronics & Communication,7.77,86.35,76.0,2,0,1,72,64,Placed
+S2484,Sai Kumar,21,Male,Computer Science,9.1,95.51,78.0,4,0,2,85,64,Placed
+S1839,Pranav Verma,21,Male,Electronics & Communication,9.0,79.28,83.0,5,0,1,76,52,Placed
+S1782,Kavya Sen,20,Female,Computer Science,6.88,65.84,66.0,0,1,0,67,82,Not Placed
+S1343,Sanya Gupta,21,Female,Information Technology,6.99,80.05,79.0,2,1,0,68,48,Placed
+S2098,Sai Sen,20,Male,Computer Science,7.36,86.19,73.0,1,0,0,65,78,Not Placed
+S2383,Aanya Joshi,21,Female,Computer Science,8.42,89.93,70.0,2,2,1,68,62,Placed
+S1071,Pranav Kumar,21,Male,Information Technology,9.28,100.0,,4,2,1,77,55,Placed
+S2217,Ishaan Mishra,22,Male,Computer Science,8.1,89.53,92.0,2,1,0,66,67,Placed
+S1991,Prisha Das,22,Female,Computer Science,8.79,75.08,,1,0,0,87,63,Placed
+S2463,Aditya Gupta,21,Male,Computer Science,6.87,80.68,85.0,1,1,2,57,49,Placed
+S2289,Aarav Rao,21,Male,Computer Science,7.81,77.83,74.0,3,0,0,68,76,Placed
+S1544,Sai Joshi,21,Male,Mechanical,9.68,79.22,94.0,2,1,2,100,41,Placed
+S1943,Meera Singh,21,Female,Computer Science,7.35,64.3,68.0,3,0,0,70,62,Placed
+S1904,Arjun Singh,22,Male,Electronics & Communication,8.12,73.28,73.0,3,0,1,72,65,Placed
+S1417,Vihaan Reddy,20,Male,Information Technology,6.56,67.31,67.0,5,0,0,63,71,Placed
+S2316,Vikram Das,23,Male,Mechanical,7.15,74.77,70.0,1,1,3,53,59,Placed
+S1965,Pooja Mishra,20,Female,Information Technology,7.05,73.78,100.0,5,0,1,59,62,Placed
+S1125,Shruti Das,22,Female,Electronics & Communication,7.46,,55.0,3,0,3,70,74,Placed
+S1494,Arjun Reddy,21,Male,Civil,6.55,68.09,70.0,3,0,3,60,67,Not Placed
+S2014,Riya Reddy,21,Female,Computer Science,6.64,66.04,60.0,3,0,1,41,57,Not Placed
+S1424,Ishika Reddy,20,Female,Mechanical,9.08,92.26,70.0,1,1,0,85,83,Placed
+S1619,Arav Mishra,20,Male,Computer Science,6.29,68.45,84.0,4,0,3,59,57,Placed
+S2049,Pranav Das,21,Male,Computer Science,7.88,75.34,93.0,2,1,1,74,53,Placed
+S1789,Nikhil Singh,23,Male,Computer Science,7.96,66.43,75.0,2,1,1,82,79,Placed
+S2277,Pranav Sen,22,Male,Information Technology,6.57,70.94,73.0,1,0,0,40,55,Not Placed
+S1621,Pooja Verma,22,Female,Electronics & Communication,7.76,75.86,94.0,3,0,2,82,57,Placed
+S1893,Ishaan Rao,21,Male,Mechanical,8.28,93.78,68.0,4,0,0,75,61,Placed
+S2358,Pooja Singh,20,Female,Information Technology,10.0,91.09,99.0,4,0,1,75,74,Placed
+S1068,Amit Sen,21,Male,Information Technology,7.03,66.35, 78 ,2,1,1,64,62,Placed
+S1768,Rohan Patel,22,Male,Computer Science,8.78,87.82,75.0,0,0,0,74,40,Placed
+S2481,Sai Das,21,Male,Computer Science,8.3,66.59,78.0,1,1,0,81,57,Placed
+S2068,Diya Verma,20,Female,Electronics & Communication,9.32,100.0,87.0,4,1,0,59,61,Placed
+S1290,Pooja Verma,21,Female,Electronics & Communication,8.5,79.48,79.0,3,0,1,64,62,Not Placed
+S2236,Tanvi Gupta,22,Female,Information Technology,7.71,95.26,73.0,1,1,0,67,61,Not Placed
+S1825,Vihaan Nair,21,Male,Computer Science,7.06,79.52,76.0,2,0,0,41,58,Placed
+S2094,Pranav Mishra,20,Male,Mechanical,8.47,84.62,80.0,3,0,0,75,74,Placed
+S1241,Siddharth Chatterjee,20,Male,Electronics & Communication,6.88,70.74,57.0,3,1,0,71,70,Not Placed
+S1620,Meera Sharma,21,Female,Computer Science,7.28,63.24,67.0,1,0,0,48,61,Placed
+S2182,Riya Sharma,22,Female,Computer Science,,83.33,100.0,0,0,2,53,70,Placed
+S1572,Meera Patel,20,Female,Civil,5.85,68.03,55.0,0,1,0,59,50,Not Placed
+S1889,Rohan Verma,21,Male,Electronics & Communication,8.96,76.31,69.0,3,0,1,79,83,Placed
+S1986,Neha Gupta,21,Female,Computer Science,6.89,76.83,68.0,3,0,0,63,54,Not Placed
+S2152,Aditya Kumar,22,Male,Computer Science,7.1,81.32,64.0,1,0,1,68,89,Placed
+S1498,Aditi Patel,20,Female,Computer Science,7.33,70.35,57.0,3,0,1,64,56,Not Placed
+S1272,Aditya Verma,21,Male,Computer Science,9.11,83.7,87.0,5,0,1,77,57,Placed
+S1307,Aditi Verma,21,Female,Computer Science,5.74,55.15,66.0,1,0,0,60,68,Not Placed
+S2175,Aditya Verma,20,Male,Information Technology,5.46,67.76,46.0,0,0,1,45,78,Not Placed
+S1354,Diya Sharma,22,Female,Information Technology,7.47,85.32,83.0,2,1,0,72,57,Placed
+S1352,Ishika Mehra,23,Female,Electronics & Communication,5.78,64.42,67.0,1,0,0,57,67,Not Placed
+S1480,Aarav Choudhury,21,Male,Electronics & Communication,6.88,59.69,69.0,0,0,0,84,73,Not Placed
+S1812,Rahul Sen,20,Male,Information Technology,7.27,58.62,64.0,2,0,2,44,92,Not Placed
+S1030,Pranav Joshi,21,Male,Mechanical,7.12,69.88,79,4,1,0,84,73,Placed
+S2459,Tanvi Singh,22,Female,Electronics & Communication,6.73,60.44,65.0,5,0,1,45,78,Not Placed
+S1924,Arjun Gupta,21,Male,Mechanical,7.74,81.67,72.0,2,1,1,70,82,Placed
+S2191,Kabir Sharma,21,Male,Computer Science,8.8,79.79,90.0,0,2,1,69,53,Placed
+S1066,Kavya Gupta,21,Female,Information Technology,10.0,81.14,100,3,2,1,58,68,Placed
+S2051,Siddharth Mehra,21,Male,Mechanical,10.0,89.52,84.0,5,1,1,85,66,Placed
+S1142,Ananya Mishra,22,Female,Mechanical,8.75,77.84,75.0,5,1,0,83,68,Placed
+S1874,Tanvi Patel,21,Female,Mechanical,7.65,72.88,100.0,3,0,2,82,68,Placed
+S2121,Neha Mishra,21,Female,Civil,9.22,89.61,89.0,2,1,0,80,72,Placed
+S1568,Kavya Das,21,Female,Mechanical,7.86,72.33,68.0,5,0,1,47,43,Not Placed
+S2451,Aditya Rao,20,Male,Electronics & Communication,10.0,86.92,100.0,4,0,1,82,42,Placed
+S2284,Aarav Kumar,21,Male,Electronics & Communication,6.87,61.88,69.0,3,1,1,62,46,Not Placed
+S2471,Kavya Nair,20,Female,Electronics & Communication,6.88,65.21,,3,0,2,46,51,Placed
+S1317,Sai Chatterjee,21,Male,Computer Science,8.27,81.4,99.0,1,1,1,64,56,Placed
+S1491,Pranav Nair,23,Male,Computer Science,8.78,90.44,93.0,1,0,0,78,67,Placed
+S1722,Nikhil Mishra,21,Male,Mechanical,7.54,82.15,69.0,5,0,2,76,75,Placed
+S2337,Aanya Verma,22,Female,Computer Science,9.15,89.11,100.0,4,0,0,90,76,Placed
+S1971,Nikhil Das,20,Male,Information Technology,8.02,82.62,81.0,4,1,0,81,65,Placed
+S2141,Aditya Mishra,19,Male,Information Technology,7.15,72.25,84.0,5,1,0,47,50,Placed
+S2262,Siddharth Sen,20,Male,Computer Science,8.12,78.93,83.0,2,0,2,81,65,Placed
+S1185,Arjun Das,20,Male,Information Technology,7.35,65.25,76.0,2,1,1,69,63,Not Placed
+S2361,Meera Gupta,20,Female,Information Technology,6.03,61.12,83.0,2,1,0,62,86,Placed
+S2036,Meera Das,23,Female,Computer Science,8.35,64.17,,1,1,1,78,67,Placed
+S1725,Rahul Reddy,22,Male,Information Technology,8.99,90.41,86.0,5,0,0,70,53,Placed
+S1275,Arjun Rao,21,Male,Information Technology,6.78,70.43,65.0,3,0,0,66,97,Not Placed
+S1045,Arav Rao,21,Male,Computer Science,6.63,69.28,86,2,0,0,53,58,Not Placed
+S1060,Neha Reddy,22,Female,Electronics & Communication,6.0,68.25,48,3,0,4,51,67,Placed
+S2055,Prisha Rao,21,Female,Mechanical,8.23,88.78,73.0,1,1,0,66,91,Placed
+S1811,Tanvi Verma,21,Female,Electronics & Communication,,73.9,100.0,3,0,1,73,66,Not Placed
+S1024,Pranav Kumar,20,Male,Civil,8.55,68.4,70,2,0,0,91,71,Not Placed
+S1579,Riya Singh,20,Female,Computer Science,8.09,78.97,73.0,2,1,4,59,61,Placed
+S2232,Arav Chatterjee,21,Male,Electronics & Communication,7.0,78.15,55.0,2,3,1,76,47,Not Placed
+S1248,Amit Singh,21,Male,Computer Science,8.26,86.34,86.0,3,1,0,78,53,Placed
+S1757,Ananya Sen,22,Female,Mechanical,6.77,64.82,54.0,1,0,1,58,70,Not Placed
+S1116,Rahul Sen,21,Male,Computer Science,6.97,69.57,56.0,1,0,0,64,67,Placed
+S1434,Amit Reddy,20,Male,Mechanical,7.96,82.44,78.0,2,0,1,83,48,Placed
+S1355,Aanya Gupta,21,Female,Information Technology,5.78,52.23,92.0,1,0,1,38,66,Not Placed
+S2396,Ira Reddy,20,Female,Electronics & Communication,6.74,68.73,79.0,1,1,1,52,70,Not Placed
+S1375,Shruti Choudhury,20,Female,Computer Science,6.51,72.77,67.0,1,0,1,64,80,Not Placed
+S1753,Amit Singh,21,Male,Computer Science,8.3,79.22,75.0,4,1,0,74,72,Placed
+S2199,Shruti Rao,20,Female,Civil,10.0,77.47,100.0,4,1,0,82,75,Placed
+S1079,Sai Gupta,20,Male,Computer Science,9.21,83.17,91%,4,0,1,86,75,Placed
+S1271,Rahul Nair,20,Male,Information Technology,7.64,83.29,83.0,5,1,1,60,76,Placed
+S2398,Tanvi Chatterjee,22,Female,Electronics & Communication,7.21,79.86,77.0,0,0,1,73,80,Not Placed
+S1240,Shruti Patel,22,Female,Computer Science,7.25,75.61,82.0,1,0,2,65,55,Placed
+S1351,Shruti Rao,20,Female,Mechanical,8.28,84.6,96.0,4,0,1,69,46,Placed
+S1016,Vihaan Singh,20,Male,Computer Science,8.05,88.76,64%,3,0,1,76,50,Not Placed
+S2193,Sai Reddy,20,Male,Information Technology,5.68,,86.0,2,0,0,72,69,Not Placed
+S1359,Neha Reddy,20,Female,Computer Science,8.19,63.31,84.0,4,0,0,65,57,Placed
+S1304,Aditi Mishra,21,Female,Computer Science,,83.52,88.0,5,0,1,90,64,Placed
+S1416,Nikhil Das,20,Male,Computer Science,6.72,62.56,76.0,1,0,0,56,70,Not Placed
+S1433,Kavya Chatterjee,21,Female,Computer Science,6.95,72.96,78.0,1,0,1,58,60,Not Placed
+S1278,Rahul Chatterjee,20,Male,Computer Science,7.33,82.27,75.0,3,2,1,81,68,Placed
+S1615,Rohan Sharma,21,Male,Computer Science,9.68,93.77,70.0,1,1,0,71,60,Placed
+S2213,Shruti Das,20,Female,Mechanical,6.58,61.17,72.0,4,0,0,57,73,Not Placed
+S1539,Pooja Rao,20,Female,Electronics & Communication,7.81,64.61,85.0,3,2,1,63,75,Placed
+S2001,Kavya Reddy,22,Female,Computer Science,6.15,76.45,87.0,4,0,0,61,54,Not Placed
+S1372,Kavya Choudhury,21,Female,Computer Science,8.07,65.42,86.0,1,0,0,67,47,Placed
+S1629,Vikram Sen,22,Male,Electronics & Communication,7.45,72.77,87.0,4,0,0,60,60,Not Placed
+S2264,Sai Nair,21,Male,Civil,5.83,76.06,76.0,2,0,2,40,74,Not Placed
+S1005,Aditya Choudhury,20,Male,Computer Science,9.0,100.0, 100 ,5,1,1,69,46,Placed
+S2401,Nikhil Sen,22,Male,Information Technology,7.01,65.09,68.0,3,0,0,54,54,Not Placed
+S2074,Aniket Mishra,21,Male,Electronics & Communication,8.25,72.27,85.0,5,1,2,81,74,Placed
+S2031,Riya Choudhury,21,Female,Electronics & Communication,8.59,82.33,70.0,1,0,0,71,74,Placed
+S1967,Rahul Sen,21,Male,Electronics & Communication,8.58,80.19,73.0,5,1,3,94,94,Placed
+S1486,Rohan Verma,22,Male,Mechanical,8.05,83.39,63.0,1,0,0,59,52,Not Placed
+S2464,Aditi Mishra,22,Female,Information Technology,6.78,60.83,64.0,4,0,1,65,65,Not Placed
+S1773,Kabir Sharma,21,Male,Electronics & Communication,6.72,64.48,73.0,1,1,0,72,66,Not Placed
+S1977,Kavya Mehra,22,Female,Computer Science,7.25,72.49,71.0,3,0,0,69,61,Placed
+S1975,Nikhil Nair,21,Male,Information Technology,7.25,80.88,83.0,2,0,3,75,58,Placed
+S2011,Arjun Kumar,21,Male,Computer Science,8.17,68.02,72.0,3,0,0,99,62,Placed
+S1044,Aditya Sharma,22,Male,Information Technology,7.49,61.62, 79 ,2,3,4,74,69,Placed
+S1427,Ishika Sharma,20,Female,Computer Science,8.61,80.08,81.0,5,1,0,65,78,Placed
+S1850,Vihaan Kumar,22,Male,Computer Science,5.0,71.44,76.0,2,2,0,52,87,Not Placed
+S2373,Tanvi Kumar,21,Female,Mechanical,7.21,68.17,70.0,3,1,1,59,78,Not Placed
+S1507,Ananya Mishra,21,Female,Electronics & Communication,7.42,81.63,56.0,3,1,1,60,65,Placed
+S1102,Kabir Nair,22,Male,Electronics & Communication,5.75,57.29,40.0,4,0,1,80,72,Not Placed
+S2103,Prisha Kumar,20,Female,Computer Science,6.36,71.51,56.0,2,0,0,76,61,Not Placed
+S1108,Meera Singh,21,Female,Mechanical,8.61,81.01,77.0,0,0,1,54,66,Placed
+S2069,Aditi Reddy,20,Female,Civil,7.83,86.4,51.0,3,1,1,79,64,Placed
+S2205,Siddharth Reddy,21,Male,Civil,9.43,92.22,91.0,2,0,0,100,74,Placed
+S1431,Aditya Singh,22,Male,Computer Science,8.44,77.36,89.0,5,0,0,69,67,Placed
+S1840,Shruti Sen,20,Female,Mechanical,8.89,86.95,60.0,3,0,1,82,48,Not Placed
+S2002,Sneha Verma,21,Female,Computer Science,6.89,79.46,85.0,3,0,3,75,66,Not Placed
+S2288,Ira Mehra,22,Female,Computer Science,5.36,64.98,67.0,0,0,0,49,66,Not Placed
+S2180,Aditi Singh,23,Female,Electronics & Communication,9.01,83.31,79.0,3,0,3,96,61,Placed
+S1712,Ishaan Nair,20,Male,Information Technology,6.39,60.12,72.0,2,1,1,93,62,Placed
+S1129,Pranav Singh,20,Male,Computer Science,9.24,85.84,92.0,5,1,1,76,71,Placed
+S2455,Tanvi Patel,19,Female,Information Technology,10.0,85.4,83.0,4,1,0,93,91,Placed
+S2448,Riya Joshi,22,Female,Computer Science,8.96,79.98,91.0,2,0,0,82,79,Placed
+S1694,Arav Chatterjee,22,Male,Electronics & Communication,6.66,67.76,52.0,2,0,0,63,67,Not Placed
+S1530,Prisha Chatterjee,21,Female,Mechanical,8.02,78.05,66.0,3,1,2,76,58,Placed
+S1665,Ananya Joshi,20,Female,Information Technology,7.95,75.18,63.0,0,0,0,60,86,Not Placed
+S2482,Sai Choudhury,20,Male,Electronics & Communication,7.37,73.81,85.0,3,1,0,56,86,Not Placed
+S1865,Vikram Das,20,Male,Computer Science,6.52,79.32,60.0,0,0,0,53,73,Not Placed
+S2384,Ishika Patel,20,Female,Electronics & Communication,7.15,72.32,,3,1,1,58,72,Placed
+S1033,Arav Sen,22,Male,Computer Science,8.53,75.59,86,4,0,1,83,58,Placed
+S1675,Meera Mehra,21,Female,Information Technology,8.94,90.24,89.0,4,0,0,69,53,Placed
+S1472,Rahul Verma,22,Male,Computer Science,6.4,73.75,81.0,2,1,0,65,62,Not Placed
+S1382,Vikram Mishra,21,Male,Computer Science,7.44,81.05,66.0,0,1,1,83,48,Placed
+S2164,Pooja Reddy,20,Female,Computer Science,8.73,78.07,86.0,3,1,2,59,40,Placed
+S1452,Arjun Sharma,21,Male,Computer Science,8.57,71.69,100.0,1,0,1,59,62,Placed
+S2304,Aniket Joshi,22,Male,Electronics & Communication,9.42,74.34,100.0,4,0,0,81,54,Placed
+S1232,Kavya Patel,22,Female,Computer Science,7.21,59.6,64.0,0,2,1,82,71,Placed
+S1817,Riya Singh,20,Female,Computer Science,7.29,82.42,78.0,2,1,1,57,71,Placed
+S1527,Nikhil Sharma,20,Male,Computer Science,6.79,81.32,73.0,4,1,0,73,53,Placed
+S2465,Arjun Sharma,20,Male,Mechanical,9.62,91.92,99.0,5,0,0,79,31,Placed
+S1990,Siddharth Das,21,Male,Mechanical,7.6,75.87,64.0,1,0,2,64,54,Not Placed
+S1164,Ira Singh,22,Female,Computer Science,7.71,79.88,68.0,2,0,0,76,65,Placed
+S2084,Aanya Das,21,Female,Mechanical,9.4,90.56,84.0,5,2,2,69,48,Placed
+S2179,Ishika Rao,20,Female,Electronics & Communication,8.34,81.11,71.0,3,1,1,68,55,Placed
+S2145,Vihaan Singh,21,Male,Computer Science,7.01,70.55,92.0,4,0,0,80,66,Not Placed
+S2220,Ishika Singh,21,Female,Electronics & Communication,8.84,86.61,70.0,2,0,0,96,68,Placed
+S1262,Ananya Nair,20,Female,Information Technology,8.46,73.17,91.0,5,1,1,61,68,Placed
+S1590,Aarav Singh,21,Male,Information Technology,5.98,57.56,83.0,0,0,1,60,72,Not Placed
+S1651,Kavya Chatterjee,22,Female,Civil,6.06,58.05,76.0,1,0,1,65,95,Not Placed
+S1859,Ananya Sen,22,Female,Electronics & Communication,8.38,83.85,54.0,3,0,2,75,69,Placed
+S2201,Kavya Sharma,20,Female,Electronics & Communication,7.17,62.22,75.0,1,0,0,48,80,Not Placed
+S1820,Rahul Sen,20,Male,Computer Science,7.28,82.65,97.0,5,0,2,86,65,Placed
+S1193,Vihaan Patel,21,Male,Computer Science,5.14,82.57,62.0,5,1,1,65,62,Not Placed
+S2186,Rohan Kumar,21,Male,Computer Science,7.6,69.88,76.0,1,2,1,95,60,Placed
+S1325,Meera Verma,21,Female,Computer Science,6.84,78.09,84.0,1,0,0,53,81,Placed
+S1482,Rahul Chatterjee,21,Male,Information Technology,9.1,100.0,100.0,2,0,0,94,52,Placed
+S1064,Arav Reddy,21,Male,Information Technology,5.0,59.57,62%,2,2,3,58,52,Not Placed
+S2102,Neha Gupta,21,Female,Electronics & Communication,7.59,92.91,87.0,5,3,1,50,68,Placed
+S1245,Arjun Reddy,21,Male,Information Technology,7.39,88.33,67.0,1,0,0,75,52,Placed
+S1974,Rohan Joshi,21,Male,Information Technology,7.8,65.8,76.0,3,3,1,77,81,Placed
+S1925,Kavya Joshi,21,Female,Civil,8.07,74.9,48.0,2,0,0,74,51,Not Placed
+S1366,Tanvi Kumar,22,Female,Computer Science,6.79,64.04,74.0,2,0,1,68,65,Not Placed
+S1523,Ira Singh,21,Female,Electronics & Communication,7.06,60.14,61.0,1,0,0,73,44,Not Placed
+S1932,Riya Sen,22,Female,Computer Science,9.7,92.16,100.0,5,0,0,100,77,Placed
+S1483,Sai Das,20,Male,Computer Science,7.02,51.53,73.0,1,2,1,59,66,Placed
+S1926,Meera Verma,20,Female,Computer Science,8.22,71.39,100.0,3,1,0,55,59,Placed
+S1199,Sneha Kumar,20,Female,Information Technology,9.12,77.88,93.0,5,1,0,69,74,Placed
+S2221,Vihaan Choudhury,21,Male,Computer Science,9.73,83.25,66.0,1,1,0,89,79,Placed
+S2285,Vikram Gupta,22,Male,Information Technology,9.73,82.12,87.0,4,0,0,79,57,Placed
+S1260,Pooja Singh,20,Female,Civil,6.6,63.32,60.0,2,1,0,45,67,Not Placed
+S1567,Aanya Nair,22,Female,Information Technology,10.0,92.28,96.0,4,0,1,88,72,Placed
+S1219,Ananya Das,22,Female,Information Technology,7.14,57.91,89.0,3,0,0,52,73,Not Placed
+S1465,Sai Rao,21,Male,Computer Science,8.1,82.07,77.0,1,2,2,56,76,Placed
+S1031,Aniket Reddy,21,Male,Information Technology,7.93,87.8,75%,5,0,1,73,76,Placed
+S1057,Pooja Rao,21,Female,Computer Science,9.64,90.46,90,4,1,0,89,71,Placed
+S2224,Aarav Sen,22,Male,Information Technology,7.76,87.66,74.0,1,1,2,68,65,Placed
+S1894,Vihaan Mishra,20,Male,Civil,,63.22,72.0,1,2,1,52,70,Not Placed
+S1922,Vikram Kumar,20,Male,Mechanical,8.07,85.51,56.0,5,1,1,63,71,Placed
+S1515,Arjun Kumar,20,Male,Electronics & Communication,5.76,63.56,59.0,0,1,0,61,67,Not Placed
+S2371,Amit Das,21,Male,Civil,7.58,55.29,64.0,5,1,0,66,62,Not Placed
+S1744,Amit Verma,21,Male,Computer Science,6.45,68.94,,1,1,1,70,66,Not Placed
+S2047,Ananya Gupta,21,Female,Computer Science,6.98,81.33,62.0,3,0,4,63,67,Not Placed
+S1863,Siddharth Mehra,20,Male,Computer Science,8.43,100.0,84.0,3,0,1,83,59,Placed
+S2162,Nikhil Singh,22,Male,Computer Science,9.06,83.84,91.0,4,1,0,94,64,Placed
+S2250,Diya Gupta,21,Female,Computer Science,8.33,96.84,95.0,1,0,2,75,65,Placed
+S1414,Pooja Nair,21,Female,Mechanical,7.27,,96.0,1,0,0,59,69,Placed
+S2177,Siddharth Sen,20,Male,Electronics & Communication,5.89,53.59,59.0,1,0,1,77,91,Not Placed
+S1655,Vikram Reddy,20,Male,Electronics & Communication,6.9,74.53,73.0,2,2,0,53,72,Not Placed
+S2054,Rahul Das,21,Male,Information Technology,6.66,63.01,56.0,1,1,2,48,51,Not Placed
+S1853,Sai Mehra,22,Male,Computer Science,8.53,88.0,86.0,3,0,1,92,57,Placed
+S1100,Sanya Kumar,21,Female,Computer Science,7.08,68.61,73%,2,0,1,71,72,Placed
+S2321,Ananya Das,22,Female,Mechanical,7.94,78.79,54.0,4,3,0,89,75,Not Placed
+S1310,Rohan Mehra,22,Male,Computer Science,7.91,73.43,86.0,3,0,0,72,62,Placed
+S1276,Prisha Joshi,20,Female,Civil,7.69,61.93,70.0,2,2,2,61,50,Not Placed
+S2126,Sanya Sharma,20,Female,Computer Science,6.92,67.76,72.0,4,1,1,59,41,Not Placed
+S2390,Sanya Reddy,22,Female,Electronics & Communication,8.05,70.62,78.0,4,1,1,83,66,Placed
+S1616,Amit Verma,20,Male,Mechanical,6.78,82.9,68.0,1,1,2,76,80,Placed
+S1844,Amit Verma,21,Male,Computer Science,8.29,82.34,70.0,3,0,2,81,59,Placed
+S1637,Ishaan Joshi,22,Male,Electronics & Communication,9.2,83.83,93.0,4,0,0,80,48,Placed
+S1589,Ishika Kumar,20,Female,Mechanical,7.37,72.81,34.0,2,0,0,70,70,Not Placed
+S1381,Kavya Nair,20,Female,Computer Science,7.46,69.85,71.0,4,2,0,63,71,Placed
+S1597,Diya Singh,20,Female,Mechanical,9.74,89.76,100.0,1,0,1,93,74,Placed
+S1983,Kavya Sen,22,Female,Computer Science,7.39,69.76,90.0,1,0,1,39,52,Not Placed
+S2178,Aniket Choudhury,20,Male,Computer Science,6.84,78.05,92.0,5,0,1,57,82,Placed
+S1848,Kavya Singh,22,Female,Mechanical,8.91,83.65,68.0,2,2,1,100,48,Placed
+S1237,Riya Kumar,21,Female,Information Technology,8.17,82.15,68.0,3,0,3,56,71,Placed
+S2056,Tanvi Joshi,21,Female,Computer Science,7.89,79.66,79.0,2,0,0,74,42,Placed
+S2079,Prisha Mishra,20,Female,Information Technology,8.21,70.34,80.0,2,1,0,79,47,Placed
+S2461,Diya Patel,20,Female,Computer Science,8.15,71.09,79.0,5,0,0,64,60,Placed
+S1888,Aditi Nair,22,Female,Computer Science,9.68,82.92,100.0,3,1,1,84,100,Placed
+S1479,Siddharth Verma,21,Male,Computer Science,8.68,89.47,74.0,4,0,2,80,82,Placed
+S1209,Siddharth Sen,21,Male,Computer Science,8.01,85.91,74.0,3,0,0,85,48,Placed
+S1395,Arav Chatterjee,24,Male,Computer Science,6.56,71.3,49.0,2,0,1,60,55,Not Placed
+S1797,Amit Sen,20,Male,Information Technology,7.7,76.68,85.0,3,0,0,89,74,Placed
+S1362,Riya Kumar,21,Female,Information Technology,6.65,70.13,86.0,3,0,1,55,79,Placed
+S1059,Pooja Joshi,21,Female,Computer Science,8.71,92.56, 81 ,1,0,0,91,76,Placed
+S1311,Sanya Mehra,20,Female,Electronics & Communication,7.88,86.96,69.0,2,1,0,71,54,Placed
+S1868,Meera Singh,22,Female,Electronics & Communication,7.44,81.52,57.0,0,0,1,61,78,Placed
+S1412,Arjun Singh,20,Male,Computer Science,7.32,80.27,75.0,3,0,4,65,59,Placed
+S2393,Aditya Reddy,20,Male,Civil,7.16,76.95,76.0,2,1,0,94,74,Placed
+S2204,Sneha Choudhury,21,Female,Computer Science,7.17,62.4,70.0,3,1,1,69,69,Placed
+S1731,Aditya Mehra,20,Male,Computer Science,7.55,74.05,79.0,2,0,1,61,78,Placed
+S2223,Diya Nair,22,Female,Mechanical,6.37,87.17,73.0,2,0,1,71,75,Placed
+S1345,Meera Joshi,22,Female,Electronics & Communication,5.48,72.11,74.0,2,1,0,55,71,Not Placed
+S2299,Meera Singh,21,Female,Electronics & Communication,8.3,77.86,67.0,4,1,3,52,51,Placed
+S1869,Riya Nair,22,Female,Civil,8.18,87.81,73.0,4,0,0,61,66,Not Placed
+S2167,Vihaan Das,20,Male,Mechanical,,83.22,71.0,4,0,0,72,73,Not Placed
+S2171,Nikhil Singh,20,Male,Electronics & Communication,7.95,77.55,71.0,1,0,0,84,72,Placed
+S1716,Vikram Rao,21,Male,Mechanical,8.01,88.54,72.0,4,1,3,71,69,Placed
+S1234,Sai Das,21,Male,Computer Science,7.84,70.97,79.0,4,0,0,61,55,Not Placed
+S1632,Ishika Choudhury,21,Female,Information Technology,9.16,84.9,85.0,3,1,1,98,81,Placed
+S1197,Arav Patel,21,Male,Mechanical,6.9,76.67,77.0,0,0,0,63,56,Not Placed
+S2275,Aditi Gupta,23,Female,Information Technology,5.98,67.13,69.0,3,1,0,44,78,Not Placed
+S1082,Prisha Joshi,20,Female,Information Technology,9.08,97.45,70%,1,0,1,83,71,Placed
+S2420,Vihaan Patel,22,Male,Information Technology,8.96,90.9,95.0,2,1,2,100,70,Placed
+S2088,Rohan Joshi,21,Male,Electronics & Communication,6.22,71.72,52.0,0,2,0,59,36,Not Placed
+S2169,Meera Das,21,Female,Mechanical,7.51,67.1,67.0,2,0,0,87,56,Placed
+S1112,Pooja Choudhury,22,Female,Information Technology,8.42,83.36,65.0,5,0,2,66,62,Placed
+S2330,Aditi Sharma,20,Female,Civil,9.15,94.54,80.0,2,1,0,97,56,Placed
+S1794,Neha Choudhury,21,Female,Mechanical,9.24,94.81,65.0,3,1,0,99,68,Placed
+S1999,Prisha Rao,20,Female,Electronics & Communication,8.57,88.18,83.0,5,0,1,64,61,Placed
+S1870,Tanvi Mishra,22,Female,Information Technology,8.76,85.18,,5,1,0,96,71,Placed
+S2281,Neha Nair,22,Female,Electronics & Communication,7.47,76.18,78.0,4,0,1,56,46,Placed
+S2335,Rahul Kumar,21,Male,Information Technology,6.43,61.97,63.0,3,0,0,57,37,Not Placed
+S1602,Rahul Mishra,21,Male,Electronics & Communication,8.45,86.53,85.0,3,2,1,89,80,Placed
+S1591,Aditi Gupta,22,Female,Electronics & Communication,7.98,83.03,73.0,5,0,0,76,54,Not Placed
+S1719,Meera Verma,21,Female,Computer Science,6.67,60.51,98.0,1,0,1,64,87,Placed
+S1428,Aniket Gupta,21,Male,Civil,7.78,75.82,86.0,4,2,2,59,76,Placed
+S1001,Aanya Rao,21,Female,Computer Science,7.65,81.08,99%,1,0,0,90,74,Placed
+S1333,Diya Joshi,20,Female,Electronics & Communication,6.31,62.19,86.0,1,0,0,65,66,Not Placed
+S1813,Aniket Nair,21,Male,Electronics & Communication,8.97,68.4,61.0,3,0,1,79,53,Placed
+S1003,Sanya Das,22,Female,Computer Science,7.55,75.84,63,1,0,2,56,69,Not Placed
+S2038,Pranav Choudhury,21,Male,Electronics & Communication,7.96,82.36,84.0,1,0,3,83,62,Placed
+S2033,Rohan Mishra,21,Male,Mechanical,8.97,77.62,72.0,3,0,0,84,64,Placed
+S2090,Sanya Choudhury,20,Female,Electronics & Communication,8.24,73.53,95.0,1,1,0,46,67,Placed
+S1440,Arav Choudhury,22,Male,Computer Science,8.46,64.57,88.0,2,0,2,73,78,Placed
+S1514,Rohan Sen,21,Male,Information Technology,6.96,62.74,80.0,1,0,0,50,71,Placed
+S2418,Rohan Singh,20,Male,Civil,7.94,83.38,78.0,5,1,0,61,59,Placed
+S2107,Sai Gupta,21,Male,Mechanical,6.71,62.53,68.0,2,1,0,56,58,Placed
+S1549,Arjun Chatterjee,22,Male,Computer Science,8.74,80.42,95.0,1,0,2,85,59,Placed
+S2314,Pranav Kumar,23,Male,Civil,6.1,75.82,60.0,2,0,0,54,60,Not Placed
+S1994,Kavya Gupta,20,Female,Computer Science,7.74,76.82,84.0,1,0,1,60,38,Placed
+S2497,Amit Choudhury,21,Male,Electronics & Communication,8.58,76.57,75.0,1,3,1,74,49,Placed
+S1255,Ishaan Chatterjee,22,Male,Information Technology,7.3,73.46,79.0,1,2,0,78,38,Placed
+S1323,Aarav Choudhury,23,Male,Computer Science,8.07,79.31,85.0,4,0,0,63,56,Placed
+S2106,Rohan Sharma,21,Male,Computer Science,9.59,-10.0,100.0,2,0,1,79,71,Placed
+S1745,Kavya Chatterjee,21,Female,Computer Science,5.91,71.92,70.0,4,3,1,66,59,Placed
+S1938,Ira Reddy,21,Female,Mechanical,9.02,72.11,75.0,4,3,1,98,61,Placed
+S1680,Tanvi Choudhury,21,Female,Electronics & Communication,7.58,86.67,88.0,3,0,1,89,36,Placed
+S1856,Sai Sharma,21,Male,Information Technology,6.75,75.63,72.0,0,1,0,30,65,Placed
+S2247,Riya Choudhury,20,Female,Mechanical,7.65,78.25,87.0,5,1,1,72,58,Placed
+S1340,Diya Das,22,Female,Civil,8.37,79.44,100.0,3,0,0,87,66,Placed
+S1087,Nikhil Joshi,22,Male,Electronics & Communication,8.51,79.72,77,2,1,1,83,69,Placed
+S2437,Sneha Joshi,21,Female,Electronics & Communication,6.91,65.36,78.0,2,0,0,66,73,Not Placed
+S1266,Rahul Mehra,23,Male,Computer Science,8.86,85.8,100.0,5,2,0,100,73,Placed
+S1288,Meera Sharma,22,Female,Information Technology,7.59,75.03,81.0,4,1,3,73,68,Placed
+S2499,Meera Verma,21,Female,Computer Science,7.26,75.22,86.0,4,0,1,63,68,Placed
+S2053,Aniket Verma,22,Male,Information Technology,6.51,54.51,96.0,2,0,0,73,65,Placed
+S2142,Rohan Mishra,22,Male,Mechanical,8.21,79.41,74.0,3,1,1,67,60,Placed
+S2362,Shruti Patel,21,Female,Mechanical,8.32,77.39,99.0,5,0,1,90,72,Placed
+S1562,Sneha Gupta,22,Female,Computer Science,8.64,67.9,79.0,3,2,2,97,63,Placed
+S1746,Ishika Gupta,21,Female,Computer Science,7.3,77.6,66.0,2,0,1,80,55,Placed
+S1222,Kavya Mehra,21,Female,Computer Science,7.81,82.54,97.0,5,1,1,68,66,Placed
+S1114,Arav Rao,20,Male,Electronics & Communication,9.0,96.27,52.0,3,0,0,73,51,Not Placed
+S2109,Tanvi Kumar,21,Female,Computer Science,5.86,70.95,63.0,0,0,0,61,78,Not Placed
+S1592,Pooja Sen,22,Female,Computer Science,8.62,76.29,84.0,5,1,1,72,90,Placed
+S1175,Siddharth Reddy,20,Male,Information Technology,7.83,74.93,53.0,5,0,1,71,62,Not Placed
+S1606,Vikram Patel,21,Male,Computer Science,8.05,90.93,67.0,1,0,0,66,63,Placed
+S1495,Arjun Mishra,22,Male,Computer Science,7.04,66.42,43.0,2,0,0,48,48,Not Placed
+S2189,Kabir Joshi,21,Male,Information Technology,7.18,76.39,81.0,0,1,0,74,59,Placed
+S1019,Ira Nair,21,Female,Information Technology,6.97,64.7,67%,5,0,3,62,97,Placed
+S1998,Rohan Chatterjee,20,Male,Civil,7.04,62.05,69.0,2,0,1,76,65,Not Placed
+S1286,Kavya Mishra,22,Female,Civil,7.34,65.0,63.0,2,0,0,83,74,Not Placed
+S1882,Kabir Mehra,22,Male,Information Technology,7.01,72.5,76.0,1,0,1,48,67,Not Placed
+S2269,Ananya Mehra,20,Female,Computer Science,9.02,95.51,87.0,1,0,0,65,58,Placed
+S2210,Riya Kumar,21,Female,Electronics & Communication,8.04,76.91,58.0,3,1,0,82,58,Placed
+S1032,Ira Verma,22,Female,Information Technology,7.54,82.07, 76 ,5,0,2,62,79,Placed
+S2113,Nikhil Mehra,22,Male,Information Technology,9.13,78.89,84.0,4,0,0,90,71,Placed
+S1211,Ishika Gupta,20,Female,Computer Science,7.75,80.8,82.0,1,0,0,64,57,Placed
+S1985,Amit Verma,20,Male,Electronics & Communication,8.92,93.29,64.0,2,0,1,76,62,Placed
+S2043,Aniket Das,21,Male,Computer Science,9.24,87.18,98.0,4,1,1,83,58,Placed
+S1011,Kabir Mishra,21,Male,Mechanical,8.09,78.58, 70 ,2,1,0,80,63,Placed
+S1429,Rohan Kumar,22,Male,Electronics & Communication,9.56,90.74,100.0,5,0,0,90,92,Placed
+S2211,Pooja Rao,19,Female,Computer Science,6.67,71.12,91.0,3,1,4,73,54,Placed
+S1775,Tanvi Sen,22,Female,Mechanical,6.85,71.65,74.0,1,0,0,64,47,Not Placed
+S1007,Sneha Gupta,22,Female,Electronics & Communication,8.63,80.12,69%,3,0,0,76,60,Placed
+S1189,Aanya Rao,21,Female,Computer Science,6.5,81.58,77.0,3,0,1,46,54,Not Placed
+S1383,Pooja Mishra,20,Female,Information Technology,7.59,71.92,71.0,2,1,0,57,64,Placed
+S2328,Tanvi Nair,21,Female,Electronics & Communication,8.6,92.33,88.0,4,1,3,85,66,Placed
+S1501,Riya Kumar,17,Female,Mechanical,6.41,72.39,75.0,3,1,1,64,75,Not Placed
+S2032,Ananya Chatterjee,22,Female,Mechanical,9.14,71.49,93.0,5,0,1,100,66,Placed
+S1809,Tanvi Mishra,21,Female,Information Technology,8.42,81.25,64.0,5,2,1,89,59,Placed
+S1917,Nikhil Mishra,22,Male,Electronics & Communication,7.73,66.35,59.0,3,0,1,79,51,Placed
+S1084,Vikram Sharma,20,Male,Computer Science,9.5,100.0,84,5,0,2,81,44,Placed
+S1683,Ishaan Verma,22,Male,Information Technology,8.35,75.67,76.0,4,1,3,74,59,Placed
+S1049,Rohan Chatterjee,22,Male,Computer Science,8.77,82.56,100%,3,2,0,67,62,Placed
+S2138,Aditya Chatterjee,21,Male,Computer Science,7.3,77.99,88.0,2,0,1,63,55,Placed
+S1156,Nikhil Patel,21,Male,Computer Science,7.68,71.25,91.0,3,0,1,60,49,Placed
+S1908,Ishika Rao,21,Female,Mechanical,6.81,75.45,83.0,3,1,1,73,89,Placed
+S2411,Pooja Singh,22,Female,Computer Science,7.46,75.64,99.0,4,0,0,76,64,Placed
+S1430,Riya Verma,21,Female,Information Technology,7.82,66.17,68.0,1,0,1,62,57,Placed
+S2066,Aniket Chatterjee,21,Male,Electronics & Communication,7.14,60.29,61.0,5,2,2,62,45,Not Placed
+S1821,Aanya Rao,21,Female,Computer Science,8.5,86.46,97.0,4,0,1,100,72,Placed
+S2243,Sanya Gupta,21,Female,Information Technology,9.35,90.49,84.0,2,1,0,84,52,Placed
+S2496,Rahul Sharma,20,Male,Civil,6.56,69.49,59.0,2,1,3,46,64,Not Placed
+S1535,Pranav Reddy,20,Male,Computer Science,7.73,79.83,90.0,5,1,0,64,57,Placed
+S1180,Ira Singh,20,Female,Mechanical,5.43,56.83,55.0,1,1,1,41,62,Not Placed
+S1426,Meera Mishra,23,Female,Mechanical,7.38,68.84,60.0,2,1,0,60,49,Not Placed
+S2261,Vikram Joshi,22,Male,Computer Science,8.75,81.3,69.0,1,1,1,74,63,Placed
+S1755,Tanvi Chatterjee,22,Female,Information Technology,9.25,100.0,91.0,3,1,0,56,72,Placed
+S2027,Aniket Chatterjee,21,Male,Computer Science,7.63,81.89,85.0,1,1,1,69,71,Placed
+S1830,Aniket Gupta,20,Male,Electronics & Communication,8.14,70.8,75.0,2,1,0,59,54,Placed
+S1364,Neha Verma,21,Female,Civil,6.57,66.27,,2,1,0,77,54,Placed
+S2190,Vihaan Mishra,21,Male,Information Technology,7.95,72.81,76.0,3,0,1,74,59,Placed
+S2212,Neha Sen,20,Female,Computer Science,9.0,77.32,100.0,3,0,1,83,59,Placed
+S1347,Pranav Sen,21,Male,Computer Science,7.42,70.55,86.0,3,3,1,62,77,Placed
+S2095,Sai Rao,22,Male,Computer Science,8.22,60.58,87.0,1,0,0,70,71,Placed
+S1644,Rahul Chatterjee,21,Male,Electronics & Communication,6.28,74.89,72.0,0,0,1,49,59,Not Placed
+S1669,Pranav Choudhury,21,Male,Information Technology,7.71,77.52,84.0,2,1,2,63,58,Placed
+S2086,Pranav Choudhury,21,Male,Computer Science,7.77,80.82,77.0,2,1,1,75,67,Placed
+S1598,Kavya Chatterjee,20,Female,Computer Science,8.14,68.94,80.0,3,1,1,82,57,Placed
+S1577,Ananya Reddy,21,Female,Mechanical,7.68,100.0,,4,0,0,75,73,Placed
+S2323,Sneha Chatterjee,20,Female,Electronics & Communication,9.06,91.81,82.0,2,0,0,71,59,Placed
+S1244,Sanya Nair,20,Female,Information Technology,7.2,80.08,73.0,2,1,2,67,74,Placed
+S1818,Vikram Mehra,22,Male,Information Technology,5.81,56.82,56.0,3,0,1,58,65,Not Placed
+S1627,Ananya Patel,21,Female,Computer Science,6.61,66.43,75.0,1,1,0,73,62,Not Placed
+S1778,Sai Chatterjee,20,Male,Electronics & Communication,9.23,74.17,90.0,4,0,1,97,73,Placed
+S1906,Sanya Singh,21,Female,Electronics & Communication,7.56,77.3,,2,0,2,71,44,Not Placed
+S1421,Tanvi Chatterjee,21,Female,Computer Science,7.74,85.04,83.0,3,1,1,61,82,Placed
+S2436,Kavya Mishra,21,Female,Information Technology,6.69,71.43,68.0,0,1,1,57,59,Placed
+S1555,Amit Mehra,21,Male,Computer Science,7.9,67.66,82.0,2,0,1,65,67,Not Placed
+S1309,Ishika Rao,21,Female,Computer Science,7.68,76.75,74.0,1,0,0,69,65,Not Placed
+S2111,Kavya Reddy,20,Female,Electronics & Communication,9.28,95.16,91.0,3,1,1,83,60,Placed
+S1399,Aniket Choudhury,21,Male,Computer Science,6.06,65.87,64.0,2,1,0,50,61,Not Placed
+S1371,Rahul Joshi,22,Male,Electronics & Communication,7.31,68.32,45.0,4,0,0,65,83,Not Placed
+S1055,Kavya Joshi,21,Female,Mechanical,7.14,73.53,65%,2,3,2,59,72,Placed
+S1800,Amit Patel,20,Male,Electronics & Communication,8.04,75.42,77.0,2,1,2,81,68,Placed
+S1760,Kabir Choudhury,21,Male,Computer Science,8.26,86.02,85.0,2,0,0,78,82,Placed
+S1313,Kabir Sharma,21,Male,Computer Science,8.3,76.13,76.0,3,0,1,75,60,Placed
+S1937,Aditi Reddy,22,Female,Information Technology,8.62,78.56,90.0,1,0,0,96,81,Placed
+S2209,Meera Mehra,21,Female,Electronics & Communication,7.79,66.84,67.0,3,1,1,83,70,Placed
+S1110,Pranav Kumar,20,Male,Electronics & Communication,7.11,87.97,65.0,5,1,0,69,78,Placed
+S1814,Siddharth Kumar,20,Male,Electronics & Communication,7.88,68.01,70.0,3,0,1,97,62,Placed
+S2440,Pranav Gupta,21,Male,Information Technology,7.27,75.0,87.0,1,0,0,84,62,Placed
+S1101,Pranav Chatterjee,23,Male,Information Technology,7.69,68.67,90.0,5,0,0,84,63,Placed
+S2233,Amit Nair,21,Male,Information Technology,6.71,82.24,64.0,2,0,1,57,66,Placed
+S1681,Riya Chatterjee,20,Female,Information Technology,7.66,68.68,89.0,2,0,1,49,79,Placed
+S2453,Aarav Singh,20,Male,Electronics & Communication,7.8,80.52,86.0,2,1,3,61,66,Placed
+S1267,Aditi Kumar,21,Female,Computer Science,8.42,68.75,87.0,5,1,1,100,58,Placed
+S2327,Aditya Gupta,21,Male,Mechanical,7.89,86.81,75.0,2,0,0,70,65,Placed
+S1297,Pranav Reddy,21,Male,Electronics & Communication,7.64,76.88,67.0,2,2,1,76,46,Placed
+S2352,Meera Kumar,22,Female,Mechanical,6.61,77.97,89.0,5,0,0,72,58,Placed
+S2238,Sneha Verma,22,Female,Civil,7.77,71.4,62.0,4,0,0,90,37,Not Placed
+S2341,Tanvi Patel,22,Female,Computer Science,8.8,74.82,75.0,1,0,1,72,77,Placed
+S1966,Aditya Reddy,21,Male,Computer Science,5.49,61.46,69.0,3,0,1,44,63,Not Placed
+S1378,Sneha Rao,22,Female,Civil,6.71,73.62,54.0,2,1,1,64,63,Not Placed
+S1287,Aditi Mishra,22,Female,Information Technology,7.93,72.46,80.0,0,0,1,74,80,Placed
+S2454,Arav Sen,20,Male,Computer Science,9.14,85.34,67.0,5,0,1,61,68,Placed
+S1742,Ira Choudhury,21,Female,Mechanical,8.54,67.52,83.0,5,0,0,51,55,Placed
+S1127,Aanya Sen,20,Female,Information Technology,7.54,75.94,88.0,3,0,0,80,65,Placed
+S1328,Sneha Singh,22,Female,Computer Science,8.17,71.52,86.0,5,0,1,63,90,Placed
+S1293,Pranav Verma,21,Male,Electronics & Communication,9.68,87.58,60.0,3,0,1,88,52,Placed
+S2354,Aniket Joshi,19,Male,Computer Science,7.48,66.18,80.0,2,0,0,58,57,Placed
+S2041,Kabir Joshi,20,Male,Computer Science,7.73,76.53,64.0,5,0,0,73,55,Placed
+S2408,Diya Sen,20,Female,Civil,5.17,63.8,54.0,1,1,2,44,74,Not Placed
+S1356,Meera Chatterjee,20,Female,Computer Science,9.27,95.08,89.0,5,0,0,96,69,Placed
+S1171,Sanya Joshi,22,Female,Computer Science,7.22,78.6,73.0,2,0,2,65,60,Placed
+S1004,Ishaan Das,21,Male,Computer Science,7.14,87.66,77%,0,0,3,54,62,Placed
+S2019,Riya Reddy,21,Female,Civil,7.69,81.29,84.0,3,0,1,71,53,Placed
+S2345,Pranav Choudhury,21,Male,Electronics & Communication,7.86,82.28,77.0,3,1,0,54,69,Placed
+S1210,Ananya Choudhury,22,Female,Information Technology,5.3,54.31,62.0,1,0,1,50,85,Not Placed
+S1611,Vihaan Sharma,20,Male,Electronics & Communication,8.71,75.67,74.0,4,0,2,92,58,Placed
+S1528,Ira Joshi,21,Female,Computer Science,6.9,70.04,58.0,2,3,0,61,61,Placed
+S1141,Sai Kumar,21,Male,Information Technology,6.39,54.44,49.0,2,2,0,58,61,Not Placed
+S2101,Sai Singh,21,Male,Computer Science,8.28,80.99,75.0,3,0,0,76,75,Placed
+S2006,Ishaan Singh,21,Male,Computer Science,5.85,70.19,62.0,1,0,2,43,62,Not Placed
+S1661,Vihaan Patel,21,Male,Computer Science,8.52,84.7,86.0,2,0,0,68,67,Placed
+S2202,Pranav Choudhury,22,Male,Information Technology,5.0,56.92,49.0,5,1,1,66,75,Not Placed
+S1933,Tanvi Mehra,21,Female,Computer Science,6.11,64.38,59.0,1,0,0,53,60,Not Placed
+S2075,Neha Kumar,22,Female,Information Technology,9.54,94.27,100.0,4,1,2,100,81,Placed
+S1533,Siddharth Verma,19,Male,Civil,7.84,81.95,76.0,5,1,0,68,41,Placed
+S1200,Aditya Mishra,21,Male,Electronics & Communication,8.06,89.32,59.0,3,0,1,75,69,Not Placed
+S1905,Vihaan Sharma,22,Male,Electronics & Communication,7.79,78.47,75.0,2,0,1,62,31,Not Placed
+S2228,Aniket Reddy,22,Male,Computer Science,7.42,69.43,70.0,4,2,1,77,72,Placed
+S2427,Pooja Das,19,Female,Computer Science,7.58,76.56,49.0,4,1,2,67,73,Placed
+S1529,Neha Das,20,Female,Electronics & Communication,8.01,72.81,69.0,5,0,0,76,50,Placed
+S2252,Aditya Patel,22,Male,Mechanical,9.6,80.19,80.0,2,0,1,80,61,Placed
+S1011,Kabir Mishra,21,Male,Mechanical,8.09,78.58, 70 ,2,1,0,80,63,Placed
+S1148,Meera Patel,23,Female,Computer Science,7.18,74.56,96.0,5,1,1,91,55,Placed
+S1984,Arjun Nair,21,Male,Computer Science,7.01,79.92,67.0,1,1,0,57,83,Placed
+S1283,Ira Patel,21,Female,Civil,7.59,57.63,45.0,2,0,1,93,48,Not Placed
+S1299,Rahul Kumar,22,Male,Computer Science,7.73,71.94,65.0,4,0,0,74,70,Not Placed
+S1630,Aanya Kumar,20,Female,Mechanical,8.77,81.85,81.0,3,0,1,73,80,Placed
+S1292,Sanya Sharma,20,Female,Information Technology,7.5,79.75,66.0,1,0,0,81,54,Not Placed
+S2386,Sai Nair,19,Male,Mechanical,9.25,85.12,82.0,3,0,0,62,67,Placed
+S2301,Kavya Mishra,21,Female,Computer Science,7.04,69.5,,3,1,1,81,44,Placed
+S2350,Aarav Mehra,21,Male,Civil,7.0,77.66,50.0,5,0,0,73,76,Not Placed
+S1561,Amit Das,21,Male,Mechanical,8.13,72.52,82.0,3,3,0,84,58,Placed
+S1553,Aditi Das,20,Female,Computer Science,8.25,78.12,92.0,1,1,0,75,47,Placed
+S1130,Aditi Sharma,21,Female,Electronics & Communication,7.39,66.4,75.0,3,0,4,69,68,Placed
+S1979,Nikhil Patel,21,Male,Information Technology,7.98,84.58,87.0,3,0,0,55,67,Placed
+S1332,Aanya Joshi,20,Female,Computer Science,7.7,78.91,79.0,2,0,0,65,51,Not Placed
+S1324,Aniket Reddy,22,Male,Electronics & Communication,7.54,75.61,59.0,3,0,0,84,67,Placed
+S1692,Aanya Rao,21,Female,Computer Science,7.4,76.7,65.0,1,0,1,64,39,Placed
+S2416,Sai Das,20,Male,Computer Science,5.0,50.13,70.0,0,0,0,59,73,Not Placed
+S2151,Sneha Sharma,21,Female,Information Technology,8.81,84.35,100.0,4,1,1,86,76,Placed
+S1136,Vikram Sen,22,Male,Civil,7.13,87.39,75.0,0,1,4,61,63,Placed
+S1679,Meera Das,21,Female,Computer Science,7.51,80.54,75.0,3,0,0,69,59,Placed
+S2413,Vihaan Sen,20,Male,Mechanical,7.86,84.04,68.0,3,1,0,72,62,Placed
+S1737,Rohan Choudhury,20,Male,Mechanical,7.94,73.62,86.0,5,0,1,64,72,Placed
+S1436,Nikhil Gupta,22,Male,Electronics & Communication,7.67,72.94,77.0,1,0,0,81,52,Not Placed
+S1670,Ira Das,21,Female,Computer Science,8.59,81.13,86.0,2,0,0,80,51,Placed
+S1866,Aditya Mishra,22,Male,Computer Science,8.36,94.49,79.0,4,1,0,87,67,Placed
+S1711,Aarav Das,20,Male,Computer Science,8.39,75.57,72.0,3,1,3,98,67,Placed
+S1799,Sai Mehra,22,Male,Computer Science,6.69,64.31,64.0,2,0,3,62,87,Placed
+S1159,Kavya Joshi,21,Female,Mechanical,10.0,100.0,72.0,2,1,3,87,81,Placed
+S2028,Vikram Reddy,21,Male,Information Technology,9.97,97.34,85.0,5,1,0,96,58,Placed
+S2308,Arav Verma,21,Male,Civil,6.92,87.06,61.0,2,1,0,67,59,Placed
+S1584,Pooja Mishra,20,Female,Information Technology,6.44,76.32,57.0,1,1,1,59,63,Not Placed
+S1353,Ishaan Verma,19,Male,Information Technology,9.11,92.33,90.0,1,1,0,85,77,Placed
+S2081,Pooja Sharma,21,Female,Civil,7.69,81.62,81.0,3,2,1,66,72,Placed
+S2311,Kavya Kumar,20,Female,Computer Science,7.77,79.42,51.0,1,0,1,84,59,Not Placed
+S1545,Shruti Patel,21,Female,Electronics & Communication,9.55,94.96,75.0,2,1,4,100,69,Placed
+S1571,Arav Chatterjee,21,Male,Computer Science,7.49,79.57,96.0,1,0,1,73,53,Placed
+S1600,Amit Choudhury,21,Male,Information Technology,8.8,81.72,86.0,4,1,1,100,77,Placed
+S2340,Vihaan Reddy,21,Male,Mechanical,8.59,84.17,87.0,5,1,0,77,57,Placed
+S1196,Rahul Verma,20,Male,Computer Science,7.62,69.76,72.0,1,3,0,69,42,Placed
+S2349,Kabir Gupta,20,Male,Computer Science,8.17,80.21,65.0,3,2,1,70,54,Placed
+S1721,Rahul Sen,22,Male,Electronics & Communication,6.78,71.02,73.0,2,0,2,93,58,Placed
+S1439,Rahul Sharma,20,Male,Mechanical,5.35,63.91,50.0,2,1,0,56,46,Not Placed
+S1411,Rahul Mehra,19,Male,Mechanical,9.25,83.5,84.0,2,0,1,84,70,Placed
+S1097,Ananya Rao,21,Female,Mechanical,9.76,81.55,84%,1,0,1,85,56,Placed
+S2407,Aniket Reddy,21,Male,Computer Science,6.3,70.1,49.0,3,1,3,62,71,Not Placed
+S1157,Sai Reddy,21,Male,Information Technology,8.18,72.61,80.0,1,2,2,83,59,Placed
+S1420,Kavya Patel,21,Female,Computer Science,9.4,85.77,69.0,3,1,2,95,66,Placed
+S1650,Riya Patel,20,Female,Information Technology,8.28,68.72,97.0,4,0,3,73,71,Placed
+S1478,Sai Kumar,22,Male,Civil,6.77,79.88,65.0,0,1,0,48,64,Not Placed
+S1618,Aditya Mehra,22,Male,Information Technology,5.0,58.8,47.0,0,0,0,44,47,Not Placed
+S1950,Riya Mehra,21,Female,Electronics & Communication,5.46,63.01,61.0,2,0,0,72,67,Not Placed
+S1951,Pranav Gupta,21,Male,Electronics & Communication,6.44,76.66,58.0,2,1,0,64,64,Not Placed
+S1448,Ananya Nair,20,Female,Electronics & Communication,9.97,93.14,97.0,1,1,2,100,76,Placed
+S1179,Shruti Choudhury,20,Female,Civil,8.78,78.82,79.0,1,0,1,99,75,Placed
+S1391,Arjun Rao,21,Male,Computer Science,9.15,80.12,61.0,3,1,1,89,70,Placed
+S2305,Sai Choudhury,21,Male,Computer Science,6.61,68.44,79.0,4,0,3,72,74,Placed
+S1652,Rohan Reddy,22,Male,Computer Science,5.76,53.25,80.0,2,1,1,35,65,Not Placed
+S2256,Aditya Rao,20,Male,Civil,7.33,68.87,50.0,4,0,0,71,50,Not Placed
+S1614,Ishaan Singh,21,Male,Information Technology,7.63,68.44,81.0,4,0,1,52,49,Not Placed
+S1583,Rohan Mishra,21,Male,Computer Science,7.28,78.58,66.0,2,1,1,58,61,Placed
+S1701,Siddharth Mishra,20,Male,Electronics & Communication,7.19,61.92,93.0,0,0,0,79,58,Placed
+S1880,Ananya Patel,20,Female,Electronics & Communication,8.13,83.86,69.0,3,0,1,99,45,Placed
+S1827,Riya Sen,22,Female,Electronics & Communication,10.0,93.64,85.0,3,0,0,100,58,Placed
+S1756,Aditya Sharma,20,Male,Civil,7.79,84.67,67.0,1,0,1,86,63,Not Placed
+S1715,Ishaan Mishra,21,Male,Computer Science,7.38,,59.0,0,0,0,85,41,Not Placed
+S1295,Nikhil Rao,21,Male,Electronics & Communication,6.8,62.58,64.0,2,0,0,82,72,Not Placed
+S1552,Vihaan Kumar,20,Male,Information Technology,8.51,68.04,70.0,4,0,0,100,59,Placed
+S2374,Siddharth Reddy,21,Male,Computer Science,8.7,79.85,77.0,5,0,0,84,82,Placed
+S1089,Arjun Gupta,21,Male,Information Technology,8.11,83.52, 85 ,3,0,0,87,52,Placed
+S2143,Kavya Singh,22,Female,Electronics & Communication,5.96,61.11,50.0,1,2,0,86,72,Placed
+S1945,Kabir Singh,21,Male,Computer Science,7.31,70.91,81.0,3,0,0,66,78,Placed
+S1585,Kabir Chatterjee,20,Male,Computer Science,6.78,73.36,64.0,0,1,0,68,54,Placed
+S1671,Aditi Das,22,Female,Computer Science,8.0,71.03,75.0,4,0,1,88,63,Not Placed
+S2403,Ananya Kumar,21,Female,Computer Science,7.12,68.01,71.0,2,0,0,36,52,Placed
+S1708,Amit Chatterjee,20,Male,Computer Science,,87.42,78.0,2,0,1,83,88,Placed
+S1959,Sneha Sen,21,Female,Electronics & Communication,8.07,77.58,57.0,1,0,1,69,46,Not Placed
+S1291,Tanvi Patel,22,Female,Mechanical,8.66,85.69,95.0,4,0,1,86,51,Placed
+S2434,Rahul Chatterjee,21,Male,Computer Science,9.71,87.44,100.0,3,1,0,95,56,Placed
+S1706,Sanya Patel,22,Female,Mechanical,7.03,74.12,64.0,2,1,1,76,74,Not Placed
+S1349,Aanya Rao,21,Female,Electronics & Communication,5.06,52.63,74.0,0,0,1,66,50,Not Placed
+S1576,Ishaan Mishra,23,Male,Information Technology,7.65,80.63,79.0,3,0,1,94,68,Placed
+S2428,Riya Gupta,20,Female,Civil,7.48,73.87,86.0,5,0,1,60,58,Not Placed
+S1702,Shruti Reddy,22,Female,Electronics & Communication,6.62,78.7,61.0,3,0,1,56,60,Not Placed
+S1842,Nikhil Kumar,21,Male,Civil,5.64,73.08,57.0,2,0,0,63,57,Not Placed
+S1608,Vihaan Reddy,23,Male,Mechanical,8.58,83.3,83.0,2,0,2,65,54,Placed
+S1459,Vihaan Choudhury,20,Male,Computer Science,6.99,80.71,82.0,3,0,0,57,30,Placed
+S1376,Pooja Mehra,21,Female,Electronics & Communication,8.08,76.55,73.0,5,0,0,70,54,Not Placed
+S1334,Vihaan Patel,20,Male,Information Technology,9.4,,71.0,2,0,2,72,54,Placed
+S2117,Aditya Verma,21,Male,Information Technology,7.15,76.79,98.0,5,0,0,74,60,Placed
+S2339,Amit Mishra,21,Male,Mechanical,6.95,64.62,67.0,2,2,1,80,77,Placed
+S1723,Ishika Patel,23,Female,Civil,8.51,79.35,51.0,2,1,0,78,71,Placed
+S2405,Prisha Patel,22,Female,Information Technology,5.35,55.8,61.0,1,0,4,49,59,Not Placed
+S2263,Aniket Gupta,22,Male,Information Technology,8.74,86.81,83.0,3,1,0,83,84,Placed
+S1329,Pooja Sharma,21,Female,Mechanical,8.26,79.13,62.0,2,3,1,90,92,Placed
+S1319,Ishika Reddy,20,Female,Computer Science,8.63,92.74,95.0,1,0,0,82,53,Placed
+S2166,Sneha Sen,21,Female,Computer Science,9.03,61.78,85.0,4,1,2,97,51,Placed
+S1968,Ananya Gupta,21,Female,Mechanical,8.01,75.89,68.0,2,0,0,72,67,Placed
+S1013,Shruti Gupta,45,Female,Electronics & Communication,8.13,78.5,59%,4,0,2,65,81,Placed
+S1172,Sai Patel,21,Male,Information Technology,8.68,69.15,74.0,1,1,0,66,76,Placed
+S1261,Nikhil Reddy,22,Male,Information Technology,7.34,82.91,86.0,2,3,0,70,71,Placed
+S1006,Ishika Singh,21,Female,Civil,12.5,60.88,49,1,0,1,62,71,Not Placed
+S1875,Aanya Reddy,20,Female,Computer Science,7.1,74.26,74.0,4,0,0,76,62,Not Placed
+S1810,Vihaan Singh,20,Male,Information Technology,7.66,64.08,67.0,4,1,0,60,52,Placed
+S1139,Vihaan Patel,22,Male,Information Technology,6.97,60.45,94.0,1,0,2,81,71,Placed
+S1550,Riya Mishra,22,Female,Electronics & Communication,8.48,62.84,67.0,2,0,0,68,78,Placed
+S1622,Tanvi Rao,21,Female,Information Technology,7.6,55.7,77.0,1,0,2,82,55,Placed
+S1860,Ira Sen,20,Female,Computer Science,5.32,65.37,69.0,3,1,1,45,87,Not Placed
+S2119,Siddharth Mehra,21,Male,Mechanical,7.64,75.09,73.0,4,1,0,89,60,Placed
+S1559,Aarav Joshi,22,Male,Computer Science,9.74,,94.0,2,1,0,76,50,Placed
+S1140,Ishika Singh,23,Female,Information Technology,7.09,79.96,78.0,4,0,1,69,71,Placed
+S2325,Aanya Patel,21,Female,Computer Science,8.64,80.28,87.0,1,0,1,95,66,Placed
+S1887,Siddharth Chatterjee,22,Male,Electronics & Communication,6.97,58.5,42.0,0,0,0,82,58,Not Placed
+S1225,Sanya Reddy,21,Female,Electronics & Communication,9.36,100.0,92.0,3,0,0,89,81,Placed
+S2030,Sai Sharma,22,Male,Computer Science,9.0,87.57,100.0,5,0,0,70,65,Placed
+S1410,Aditya Sharma,21,Male,Mechanical,7.74,79.14,82.0,5,0,0,71,55,Placed
+S1326,Prisha Reddy,21,Female,Civil,7.89,81.77,61.0,3,0,2,73,61,Placed
+S1300,Arav Rao,21,Male,Civil,5.06,55.09,60.0,3,1,0,38,53,Not Placed
+S1900,Vihaan Singh,22,Male,Civil,6.57,77.2,57.0,3,1,3,62,70,Not Placed
+S2229,Rahul Mishra,22,Male,Computer Science,9.08,100.0,100.0,4,3,1,100,70,Placed
+S1705,Kabir Singh,21,Male,Electronics & Communication,6.56,60.1,68.0,2,1,1,55,58,Not Placed
+S2406,Ira Choudhury,21,Female,Computer Science,8.4,93.22,75.0,3,0,2,66,90,Placed
+S2183,Ishika Kumar,21,Female,Mechanical,9.6,86.22,69.0,4,1,0,85,76,Placed
+S1918,Ananya Reddy,21,Female,Information Technology,9.18,80.81,77.0,0,2,0,77,74,Placed
+S1574,Ishaan Verma,21,Male,Mechanical,7.15,71.41,59.0,3,0,1,90,60,Not Placed
+S1504,Meera Choudhury,19,Female,Information Technology,8.83,79.86,72.0,5,0,2,75,50,Placed
+S2329,Ira Reddy,21,Female,Mechanical,8.71,67.36,70.0,2,0,0,93,70,Placed
+S1004,Ishaan Das,21,Male,Computer Science,7.14,87.66,77%,0,0,3,54,62,Placed
+S2176,Tanvi Chatterjee,22,Female,Mechanical,6.09,,80.0,2,1,0,58,60,Placed
+S1468,Rahul Rao,22,Male,Mechanical,7.84,74.85,74.0,1,2,0,78,40,Placed
+S1322,Aniket Sen,23,Male,Electronics & Communication,6.95,71.7,69.0,3,0,1,56,53,Not Placed
+S1006,Ishika Singh,21,Female,Civil,12.5,60.88,49,1,0,1,62,71,Not Placed
+S1989,Rahul Reddy,21,Male,Information Technology,7.78,91.85,65.0,0,3,2,77,76,Placed
+S1548,Sneha Nair,21,Female,Mechanical,8.36,85.11,83.0,5,1,2,77,55,Placed
+S2230,Kavya Verma,21,Female,Computer Science,8.49,87.53,62.0,3,1,1,72,50,Not Placed
+S1040,Riya Verma,22,Female,Civil,7.67,85.92,51%,0,0,0,64,68,Not Placed
+S1543,Shruti Rao,21,Female,Computer Science,6.56,71.08,83.0,2,1,2,66,48,Placed
+S1243,Rahul Choudhury,20,Male,Civil,8.11,85.14,70.0,4,0,0,67,85,Placed
+S1137,Vikram Joshi,22,Male,Mechanical,9.14,87.05,89.0,2,0,0,88,56,Placed
+S2200,Shruti Mishra,21,Female,Computer Science,8.48,75.06,93.0,5,2,0,80,91,Placed
+S1612,Ishika Joshi,22,Female,Civil,7.27,73.25,68.0,2,1,1,76,80,Placed
+S1786,Meera Patel,20,Female,Electronics & Communication,8.57,80.8,73.0,0,1,0,74,44,Placed
+S2475,Amit Patel,22,Male,Computer Science,7.43,78.95,94.0,5,0,0,82,54,Placed
+S2080,Amit Nair,22,Male,Computer Science,7.72,,71.0,5,0,0,80,57,Not Placed
+S2381,Arav Mehra,21,Male,Computer Science,7.53,56.67,80.0,2,0,1,80,49,Not Placed
+S1582,Kavya Chatterjee,21,Female,Civil,8.19,69.57,,3,0,0,50,53,Not Placed
+S2490,Sai Gupta,23,Male,Information Technology,5.98,65.96,84.0,4,0,0,70,63,Not Placed
+S2085,Kabir Gupta,20,Male,Computer Science,7.0,68.15,79.0,3,1,1,81,72,Placed
+S2404,Ananya Nair,21,Female,Electronics & Communication,8.59,84.96,74.0,5,0,2,58,86,Placed
+S1377,Sai Kumar,22,Male,Computer Science,5.34,65.94,56.0,0,0,0,53,41,Not Placed
+S1315,Ishika Nair,22,Female,Computer Science,8.37,71.39,81.0,4,1,3,84,78,Placed
+S1443,Sneha Mehra,22,Female,Mechanical,9.17,90.68,91.0,4,2,1,66,77,Placed
+S1320,Arav Patel,22,Male,Computer Science,8.66,81.65,81.0,0,1,0,54,62,Placed
+S1819,Kavya Mehra,23,Female,Mechanical,7.33,68.66,72.0,2,0,1,62,80,Not Placed
+S1807,Arav Kumar,21,Male,Computer Science,7.11,74.46,78.0,1,2,0,77,66,Placed
+S2259,Neha Sharma,22,Female,Mechanical,8.29,89.76,73.0,1,0,0,86,69,Placed
+S1425,Sanya Chatterjee,21,Female,Computer Science,7.33,62.11,76.0,2,1,0,61,51,Placed
+S1554,Aniket Sen,22,Male,Computer Science,7.77,82.82,69.0,5,1,0,71,59,Placed
+S1595,Aniket Singh,22,Male,Computer Science,7.94,84.45,97.0,4,0,0,72,60,Placed
+S1909,Neha Mehra,21,Female,Mechanical,6.53,60.65,43.0,3,0,0,78,60,Not Placed
+S1662,Aanya Nair,22,Female,Civil,6.45,86.27,72.0,3,0,1,61,36,Not Placed
+S1783,Aditya Singh,19,Male,Electronics & Communication,9.44,,93.0,4,0,1,78,54,Placed
+S2231,Nikhil Gupta,21,Male,Civil,7.72,69.25,73.0,5,1,0,77,70,Placed
+S1635,Vihaan Sharma,23,Male,Electronics & Communication,8.7,82.09,73.0,3,0,1,98,58,Placed
+S1228,Arjun Nair,21,Male,Computer Science,5.17,60.42,71.0,2,0,0,44,46,Not Placed
+S2387,Sneha Rao,20,Female,Computer Science,6.94,81.31,79.0,2,1,0,65,75,Placed
+S1953,Kavya Sharma,21,Female,Information Technology,9.3,90.46,93.0,5,0,4,71,61,Placed
+S1995,Rahul Nair,21,Male,Information Technology,8.09,74.42,90.0,4,1,0,78,75,Placed
+S2198,Rohan Das,21,Male,Computer Science,8.93,81.48,100.0,5,0,2,75,38,Placed
+S1067,Aditi Choudhury,21,Female,Information Technology,,86.95,69%,1,0,0,82,55,Placed
+S1394,Ananya Singh,19,Female,Mechanical,10.0,100.0,80.0,5,1,0,76,81,Placed
+S1580,Ira Das,21,Female,Civil,6.57,79.0,57.0,1,0,1,42,66,Not Placed
+S2005,Kavya Sharma,21,Female,Computer Science,9.98,90.87,92.0,3,0,1,95,67,Placed
+S1212,Arjun Mishra,20,Male,Civil,8.23,90.68,78.0,3,0,1,71,72,Placed
+S2291,Ira Choudhury,22,Female,Electronics & Communication,7.85,78.42,63.0,3,0,1,73,61,Not Placed
+S2492,Vihaan Reddy,21,Male,Electronics & Communication,7.06,60.86,61.0,1,0,0,81,66,Not Placed
+S1537,Sanya Joshi,20,Female,Electronics & Communication,7.98,78.7,74.0,0,1,0,86,47,Placed
+S1728,Aarav Reddy,22,Male,Computer Science,7.16,92.58,100.0,4,2,0,67,61,Placed
+S1673,Arjun Patel,19,Male,Information Technology,8.31,88.25,83.0,5,0,0,59,46,Placed
+S1086,Neha Das,21,Female,Computer Science,7.26,81.91, 86 ,5,0,0,90,77,Placed
+S2365,Tanvi Choudhury,22,Female,Computer Science,8.52,78.15,66.0,4,1,0,86,75,Placed
+S1273,Sai Mishra,20,Male,Mechanical,7.02,58.28,64.0,1,0,4,45,59,Not Placed
+S1931,Shruti Kumar,23,Female,Computer Science,6.71,64.18,66.0,2,0,0,77,66,Not Placed
+S1713,Ananya Choudhury,21,Female,Electronics & Communication,7.47,,65.0,2,0,3,82,40,Not Placed
+S2366,Tanvi Singh,21,Female,Computer Science,7.05,60.39,66.0,3,1,1,57,50,Placed
+S1631,Arjun Nair,22,Male,Mechanical,6.61,86.25,55.0,2,0,0,90,58,Not Placed
+S2042,Aditi Singh,21,Female,Computer Science,7.8,78.22,68.0,0,0,0,66,100,Placed
+S2415,Tanvi Reddy,21,Female,Computer Science,9.67,89.49,76.0,3,0,0,92,56,Placed
+S1010,Ananya Mehra,22,Female,Information Technology,8.08,81.0,99%,2,0,1,76,60,Placed
+S1274,Vikram Patel,22,Male,Mechanical,6.68,63.99,60.0,2,0,0,56,72,Not Placed
+S2309,Pooja Choudhury,22,Female,Information Technology,9.06,100.0,100.0,4,0,1,60,74,Placed
+S1363,Ira Verma,22,Female,Computer Science,7.33,77.2,70.0,4,2,1,69,63,Placed
+S1623,Sneha Sen,21,Female,Information Technology,6.77,81.28,86.0,1,0,1,56,70,Placed
+S1003,Sanya Das,22,Female,Computer Science,7.55,75.84,63,1,0,2,56,69,Not Placed
+S1007,Sneha Gupta,22,Female,Electronics & Communication,8.63,80.12,69%,3,0,0,76,60,Placed
+S1312,Amit Kumar,21,Male,Information Technology,5.0,57.0,52.0,1,0,4,30,80,Not Placed
+S2235,Arav Joshi,21,Male,Information Technology,,79.78,69.0,1,1,2,72,43,Placed
+S1666,Aniket Patel,20,Male,Electronics & Communication,6.72,84.71,71.0,2,0,2,52,72,Placed
+S2478,Prisha Joshi,21,Female,Electronics & Communication,7.62,74.95,60.0,1,0,0,70,61,Not Placed
+S2493,Amit Sharma,22,Male,Computer Science,7.34,67.57,83.0,3,0,0,63,47,Placed
+S1216,Sai Mishra,21,Male,Computer Science,7.83,81.56,80.0,4,1,2,57,82,Placed
+S1695,Kabir Gupta,22,Male,Mechanical,,91.55,69.0,0,1,0,73,61,Placed
+S1028,Pooja Sharma,21,Female,Computer Science,7.86,95.94,87%,1,1,0,83,62,Placed
+S2092,Diya Sharma,22,Female,Computer Science,7.09,78.89,68.0,4,1,0,93,65,Placed
+S2430,Arav Kumar,21,Male,Mechanical,9.46,77.49,91.0,1,0,1,81,56,Placed
+S2234,Diya Chatterjee,22,Female,Computer Science,8.37,76.28,,3,0,0,56,73,Placed
+S1639,Arav Chatterjee,20,Male,Civil,7.22,58.65,71.0,1,0,1,52,76,Not Placed
+S1766,Ishika Choudhury,20,Female,Computer Science,7.91,60.92,85.0,2,0,0,88,78,Placed
+S2467,Nikhil Nair,21,Male,Computer Science,9.35,95.03,86.0,3,1,0,71,80,Placed
+S1625,Aditya Gupta,22,Male,Electronics & Communication,,75.44,60.0,2,1,2,72,68,Placed
+S2290,Arav Sen,21,Male,Electronics & Communication,6.43,74.86,55.0,3,1,2,60,64,Not Placed
+S1257,Arjun Patel,22,Male,Mechanical,7.49,85.26,81.0,0,0,2,77,51,Placed
+S1026,Sanya Nair,21,Female,Information Technology,8.15,66.0, 95 ,5,1,0,90,56,Placed
+S1337,Riya Das,21,Female,Electronics & Communication,8.43,82.14,74.0,3,0,0,82,34,Placed
+S1573,Neha Joshi,19,Female,Information Technology,7.57,68.2,84.0,3,3,0,82,56,Placed
+S1048,Arjun Patel,21,Male,Computer Science,10.0,98.96,93,3,1,1,78,57,Placed
+S1107,Kavya Rao,21,Female,Computer Science,8.27,87.86,87.0,1,0,0,75,64,Placed
+S1350,Arav Mishra,21,Male,Computer Science,9.06,70.5,75.0,3,0,0,85,79,Placed
+S1056,Aanya Mehra,21,Female,Electronics & Communication,8.4,88.68, 48 ,4,0,3,81,42,Placed
+S2246,Pranav Gupta,21,Male,Electronics & Communication,6.77,62.19,46.0,0,1,1,69,53,Not Placed
+S1214,Tanvi Das,21,Female,Mechanical,10.0,90.05,82.0,4,1,0,85,62,Placed
+S1121,Rohan Sharma,20,Male,Computer Science,-1.2,90.22,63.0,2,2,2,65,84,Placed
+S2134,Nikhil Sen,22,Male,Electronics & Communication,,87.55,53.0,2,0,0,83,59,Placed
+S1747,Vihaan Chatterjee,21,Male,Electronics & Communication,7.38,70.55,41.0,0,0,1,54,51,Not Placed
+S1073,Ira Das,22,Female,Computer Science,8.92,68.79,73%,1,1,1,87,56,Placed
+S1793,Sneha Nair,21,Female,Computer Science,10.0,100.0,100.0,5,3,1,86,59,Placed
+S1845,Rahul Gupta,21,Male,Information Technology,5.78,71.2,58.0,0,0,0,58,67,Not Placed
+S1046,Rahul Mehra,21,Male,Information Technology,7.86,175.5,80%,2,0,0,73,63,Placed
+S2279,Riya Das,22,Female,Computer Science,,62.51,76.0,5,2,1,65,48,Not Placed
+S1524,Nikhil Das,20,Male,Computer Science,8.31,82.17,75.0,2,1,1,90,78,Placed
+S1883,Neha Das,21,Female,Civil,7.97,120.0,86.0,2,0,0,79,68,Placed
+S1944,Prisha Gupta,21,Female,Electronics & Communication,8.12,79.64,84.0,4,2,0,75,77,Placed
+S2248,Siddharth Mehra,22,Male,Computer Science,7.6,66.34,86.0,2,0,1,58,74,Placed
+S1808,Shruti Sen,22,Female,Mechanical,8.28,64.31,77.0,3,0,1,68,86,Placed
+S1534,Tanvi Singh,21,Female,Electronics & Communication,7.04,72.57,64.0,4,0,1,62,50,Not Placed
+S2318,Pranav Kumar,20,Male,Computer Science,8.67,89.05,100.0,1,1,0,91,76,Placed
+S1604,Riya Mishra,21,Female,Electronics & Communication,10.0,94.83,74.0,5,1,1,89,60,Placed
+S1466,Nikhil Sen,20,Male,Civil,7.36,84.11,67.0,4,0,0,75,57,Placed
+S1899,Aniket Sharma,22,Male,Computer Science,7.55,72.84,96.0,4,1,0,66,48,Placed
+S2293,Aniket Sharma,21,Male,Civil,9.31,94.1,79.0,3,0,0,80,72,Placed
+S2108,Ananya Choudhury,21,Female,Computer Science,8.45,81.12,69.0,5,0,0,55,77,Placed
+S1963,Ishaan Kumar,21,Male,Electronics & Communication,10.0,100.0,68.0,4,1,0,84,69,Placed
+S1061,Aarav Singh,21,Male,Mechanical,7.85,91.36,79%,4,0,1,91,58,Placed
+S1901,Rohan Mishra,22,Male,Computer Science,8.35,86.78,75.0,3,1,0,89,63,Placed
+S1093,Diya Reddy,21,Female,Information Technology,9.03,86.92,94,5,1,0,84,73,Placed
+S1667,Ira Kumar,21,Female,Information Technology,7.05,77.51,76.0,2,0,1,65,68,Placed
+S1788,Diya Sen,20,Female,Electronics & Communication,8.66,84.93,61.0,2,0,0,90,30,Placed
+S1195,Nikhil Das,22,Male,Computer Science,8.36,85.96,91.0,5,1,1,81,77,Placed
+S1281,Sneha Choudhury,21,Female,Information Technology,8.33,71.16,93.0,3,0,1,83,79,Placed
+S1696,Ira Kumar,21,Female,Electronics & Communication,9.22,75.04,88.0,3,1,1,100,77,Placed
+S1360,Kabir Joshi,21,Male,Computer Science,9.28,80.14,72.0,1,1,0,70,61,Placed
+S1520,Sai Rao,20,Male,Computer Science,9.76,88.67,90.0,5,1,2,76,86,Placed
+S2050,Rahul Das,22,Male,Electronics & Communication,7.84,69.81,74.0,5,0,0,55,48,Not Placed
+S1781,Aarav Nair,22,Male,Computer Science,7.84,81.89,93.0,0,0,2,56,61,Placed
+S1183,Meera Kumar,23,Female,Computer Science,7.27,57.94,87.0,5,0,0,80,56,Placed
+S2037,Pranav Chatterjee,20,Male,Information Technology,8.51,72.93,92.0,5,1,1,68,62,Placed
+S1111,Aditi Kumar,22,Female,Civil,6.54,82.31,50.0,0,0,1,74,61,Not Placed
+S1043,Amit Joshi,21,Male,Computer Science,7.42,60.67,96%,5,0,1,81,68,Placed
+S2395,Ira Mehra,22,Female,Information Technology,8.3,76.47,83.0,2,1,1,92,56,Placed
+S1205,Sai Joshi,21,Male,Computer Science,9.4,89.01,95.0,4,0,0,96,84,Placed
+S1835,Sanya Das,21,Female,Information Technology,9.63,86.5,89.0,3,0,1,88,73,Placed
+S1053,Rahul Reddy,21,Male,Mechanical,5.0,56.33, 51 ,1,1,2,36,68,Not Placed
+S1546,Aniket Choudhury,21,Male,Information Technology,7.61,88.75,78.0,5,0,1,70,71,Placed
+S2008,Meera Reddy,21,Female,Computer Science,7.32,64.99,90.0,3,0,2,74,69,Placed
+S1910,Vihaan Rao,23,Male,Civil,7.66,71.34,79.0,5,0,0,67,49,Not Placed
+S2378,Vikram Sharma,21,Male,Information Technology,,53.29,80.0,5,1,1,39,66,Placed
+S1765,Sanya Choudhury,22,Female,Mechanical,8.57,96.24,71.0,2,2,0,85,66,Placed
+S1184,Sneha Patel,21,Female,Electronics & Communication,8.12,80.8,72.0,3,0,1,84,77,Placed
+S1138,Vikram Choudhury,21,Male,Civil,7.4,75.88,53.0,3,1,1,57,79,Placed
+S1987,Ananya Choudhury,21,Female,Computer Science,10.0,94.84,100.0,1,0,1,96,52,Placed
+S1081,Vikram Chatterjee,20,Male,Computer Science,6.64,54.37,60,3,0,1,61,55,Placed
+S2226,Aditya Gupta,22,Male,Civil,7.56,77.51,73.0,5,0,1,56,53,Not Placed
+S1106,Ira Gupta,21,Female,Computer Science,6.09,63.12,89.0,1,0,0,68,61,Placed
+S1542,Sneha Nair,21,Female,Computer Science,7.92,74.76,90.0,4,0,0,66,56,Placed
+S1980,Aarav Choudhury,22,Male,Civil,6.08,61.67,71.0,2,1,3,62,82,Not Placed
+S1481,Rohan Sen,22,Male,Mechanical,8.38,62.85,68.0,3,0,1,45,95,Placed
+S1166,Neha Verma,19,Female,Electronics & Communication,7.25,81.44,75.0,2,0,0,57,60,Not Placed
+S1249,Prisha Mehra,20,Female,Electronics & Communication,8.62,82.62,97.0,1,0,0,75,70,Placed
+S1308,Aditi Sen,20,Female,Civil,8.95,96.94,72.0,0,0,1,74,60,Placed
+S1447,Kavya Mishra,21,Female,Information Technology,7.5,85.87,75.0,1,1,2,56,71,Placed
+S1758,Prisha Reddy,20,Female,Mechanical,7.86,88.92,76.0,2,0,1,65,39,Placed
+S1335,Shruti Mishra,21,Female,Computer Science,7.05,80.27,80.0,4,1,4,76,66,Placed
+S1098,Tanvi Mishra,20,Female,Computer Science,8.89,88.33, 82 ,3,1,0,75,86,Placed
+S1940,Meera Chatterjee,20,Female,Computer Science,7.0,74.93,67.0,4,1,0,86,49,Placed
+S1738,Siddharth Joshi,21,Male,Electronics & Communication,8.94,89.75,99.0,4,0,1,75,88,Placed
+S2118,Rohan Reddy,21,Male,Computer Science,7.72,63.03,91.0,3,0,1,38,68,Placed
+S2097,Neha Mishra,20,Female,Information Technology,8.07,81.02,97.0,2,0,1,75,67,Placed
+S1103,Amit Reddy,22,Male,Electronics & Communication,9.32,80.92,85.0,3,0,0,84,79,Placed
+S1435,Kavya Patel,21,Female,Computer Science,7.62,81.83,86.0,4,0,1,60,69,Placed
+S1075,Shruti Sen,20,Female,Electronics & Communication,,76.81,77,4,1,1,80,60,Placed
+S2356,Aarav Nair,22,Male,Computer Science,6.07,76.28,71.0,3,0,2,52,81,Not Placed
+S2146,Rahul Sen,20,Male,Mechanical,7.82,79.61,67.0,1,0,2,66,36,Not Placed
+S2375,Pooja Sharma,21,Female,Electronics & Communication,5.89,84.87,54.0,2,3,1,61,62,Not Placed
+S1303,Ishaan Das,21,Male,Electronics & Communication,8.92,83.63,59.0,5,2,1,98,58,Placed
+S2278,Ishika Reddy,21,Female,Electronics & Communication,8.21,81.76,57.0,1,1,0,62,60,Placed
+S2237,Nikhil Sharma,21,Male,Electronics & Communication,7.69,85.97,97.0,2,0,0,63,80,Placed
+S1763,Ishaan Sen,20,Male,Civil,7.37,86.26,56.0,3,2,1,59,58,Not Placed
+S1734,Sai Sharma,21,Male,Information Technology,7.3,75.76,84.0,3,0,0,76,100,Placed
+S1389,Aditya Singh,20,Male,Mechanical,7.7,75.5,77.0,4,1,0,59,63,Placed
+S1236,Kabir Patel,22,Male,Computer Science,6.37,74.86,82.0,3,0,0,47,77,Not Placed
+S2260,Tanvi Sharma,22,Female,Information Technology,5.54,65.72,70.0,4,0,1,74,65,Not Placed
+S1268,Rahul Kumar,22,Male,Information Technology,9.96,89.79,100.0,3,0,3,100,71,Placed
+S1306,Vihaan Choudhury,20,Male,Mechanical,9.28,81.89,81.0,4,0,1,80,49,Placed
+S1803,Neha Joshi,21,Female,Electronics & Communication,7.74,73.42,87.0,3,0,0,97,76,Not Placed
+S1118,Sai Kumar,20,Male,Computer Science,7.14,75.4,58.0,4,1,1,72,70,Placed
+S2300,Neha Singh,21,Female,Electronics & Communication,8.16,79.02,69.0,1,3,1,61,42,Placed
+S1674,Nikhil Rao,20,Male,Civil,5.91,52.83,54.0,3,0,0,59,68,Not Placed
+S1250,Sneha Das,21,Female,Computer Science,7.92,65.3,65.0,0,3,3,80,48,Placed
+S2104,Rahul Singh,21,Male,Information Technology,9.42,89.79,83.0,2,0,3,65,69,Placed
+S2089,Ishika Kumar,21,Female,Computer Science,6.92,74.69,77.0,3,0,0,43,66,Not Placed
+S1072,Tanvi Chatterjee,20,Female,Information Technology,8.25,65.88,96,1,0,1,81,68,Placed
+S1095,Ishika Patel,20,Female,Information Technology,8.9,81.18, 88 ,1,1,3,100,59,Placed
+S1862,Amit Mishra,20,Male,Information Technology,7.35,71.61,80.0,5,0,1,45,78,Placed
+S1034,Ananya Sen,21,Female,Mechanical,8.07,74.36,,2,1,0,77,78,Placed
+S2112,Vikram Chatterjee,62,Male,Computer Science,6.66,78.86,70.0,4,1,0,61,78,Not Placed
+S1449,Aditya Das,22,Male,Computer Science,8.08,87.2,97.0,5,1,0,76,66,Placed
+S1446,Sai Rao,21,Male,Computer Science,7.56,78.4,88.0,4,0,3,73,53,Placed
+S1772,Shruti Reddy,22,Female,Mechanical,8.78,73.77,69.0,0,0,3,92,62,Placed
+S1717,Ishika Das,21,Female,Computer Science,5.07,50.0,62.0,1,1,0,44,83,Not Placed
+S1902,Ishika Joshi,21,Female,Electronics & Communication,6.39,71.33,65.0,1,0,0,93,56,Not Placed
+S2156,Tanvi Sen,21,Female,Electronics & Communication,8.7,83.36,100.0,2,2,1,84,57,Placed
+S1916,Pooja Sharma,21,Female,Information Technology,7.48,71.18,83.0,3,1,1,76,73,Placed
+S2044,Tanvi Choudhury,20,Female,Computer Science,7.34,82.26,82.0,4,0,1,68,57,Placed
+S1078,Rohan Mishra,21,Male,Computer Science,8.29,78.03,98,3,0,0,75,48,Placed
+S1085,Rohan Choudhury,22,Male,Computer Science,6.75,63.77,75%,2,0,0,63,79,Placed
+S2059,Riya Verma,21,Female,Civil,7.29,79.85,73.0,3,0,0,59,61,Not Placed
+S1083,Vikram Mehra,21,Male,Mechanical,7.62,72.73, 56 ,2,2,4,64,72,Placed
+S1458,Aditya Reddy,21,Male,Computer Science,6.51,87.25,71.0,4,1,0,62,69,Placed
+S1934,Aditya Nair,20,Male,Information Technology,6.21,70.16,62.0,5,1,1,72,71,Not Placed
+S1677,Ishika Mehra,23,Female,Computer Science,7.97,84.38,80.0,4,0,1,62,86,Placed
+S2000,Aarav Rao,20,Male,Computer Science,7.59,81.56,73.0,2,0,0,60,82,Placed
+S2409,Kabir Mehra,20,Male,Computer Science,5.68,55.05,97.0,1,1,1,64,67,Not Placed
+S1437,Sanya Kumar,21,Female,Mechanical,8.47,82.92,52.0,0,0,0,76,67,Not Placed
+S1771,Ira Nair,22,Female,Computer Science,8.69,95.0,97.0,0,1,0,91,48,Placed
+S1645,Kavya Gupta,21,Female,Computer Science,8.61,88.88,82.0,2,2,0,60,52,Placed
+S1837,Amit Sharma,21,Male,Computer Science,7.91,80.47,76.0,4,0,0,99,76,Placed
+S2174,Aditi Gupta,21,Female,Computer Science,7.19,71.46,73.0,3,1,0,80,54,Placed
+S2207,Pooja Joshi,21,Female,Civil,7.31,61.83,60.0,0,2,0,77,71,Placed
+S1405,Nikhil Patel,21,Male,Information Technology,,77.86,71.0,3,0,0,74,70,Placed
+S2319,Aanya Sharma,21,Female,Mechanical,8.74,92.43,79.0,5,1,0,94,66,Placed
+S1949,Arjun Sen,21,Male,Information Technology,7.04,81.08,80.0,2,0,0,71,83,Not Placed
+S2007,Ira Das,21,Female,Information Technology,6.22,68.44,75.0,3,0,2,56,70,Not Placed
+S1105,Arav Chatterjee,21,Male,Computer Science,8.18,78.7,89.0,1,0,1,76,49,Placed
+S1610,Vihaan Choudhury,21,Male,Information Technology,6.87,78.29,81.0,1,2,3,50,76,Placed
+S1846,Arav Kumar,21,Male,Information Technology,6.92,82.72,73.0,2,0,1,49,86,Placed
+S1689,Neha Sen,19,Female,Civil,6.83,70.6,68.0,0,0,1,66,55,Not Placed
+S1964,Arjun Chatterjee,20,Male,Electronics & Communication,8.93,78.4,82.0,1,1,2,75,67,Placed
+S1947,Siddharth Mehra,21,Male,Information Technology,7.12,75.75,75.0,2,0,1,76,56,Placed
+S1063,Arjun Choudhury,22,Male,Mechanical,5.25,59.66,64,2,0,0,48,46,Not Placed
+S1282,Rahul Kumar,21,Male,Information Technology,5.5,58.32,67.0,1,0,1,43,53,Not Placed
+S1779,Kabir Joshi,22,Male,Computer Science,7.58,73.16,85.0,5,1,0,83,61,Placed
+S2445,Siddharth Choudhury,20,Male,Electronics & Communication,7.82,65.42,87.0,1,0,1,58,50,Placed
+S1239,Aarav Reddy,21,Male,Mechanical,8.01,65.22,67.0,2,0,1,95,81,Not Placed
+S1224,Rahul Sen,20,Male,Computer Science,8.53,84.88,65.0,3,0,3,70,74,Placed
+S1146,Aditi Reddy,21,Female,Information Technology,6.94,76.83,75.0,1,0,1,70,73,Not Placed
+S2443,Rohan Patel,19,Male,Computer Science,7.82,61.09,67.0,3,2,0,99,75,Placed
+S1374,Prisha Singh,20,Female,Computer Science,8.81,80.45,87.0,2,0,0,91,63,Placed
+S2382,Arjun Nair,22,Male,Information Technology,6.33,74.61,65.0,2,0,0,68,63,Not Placed
+S1119,Aditi Sen,22,Female,Computer Science,8.22,77.05,89.0,5,1,1,84,56,Placed
+S2139,Aniket Chatterjee,21,Male,Computer Science,9.48,81.74,67.0,2,0,0,79,65,Placed
+S1251,Vikram Reddy,22,Male,Information Technology,10.0,77.31,72.0,4,1,0,100,62,Placed
+S1014,Rohan Patel,22,Male,Computer Science,6.83,71.6, 70 ,1,0,0,75,85,Placed
+S2222,Siddharth Verma,21,Male,Computer Science,8.06,93.07,72.0,2,1,0,74,70,Placed
+S1907,Ishaan Singh,21,Male,Electronics & Communication,7.67,64.16,84.0,1,0,1,76,55,Placed
+S1010,Ananya Mehra,22,Female,Information Technology,8.08,81.0,99%,2,0,1,76,60,Placed
+S1450,Riya Singh,20,Female,Computer Science,5.91,,83.0,5,0,0,47,63,Not Placed
+S2456,Pranav Kumar,20,Male,Information Technology,9.34,79.95,100.0,3,0,2,69,78,Placed
+S1709,Ishaan Verma,22,Male,Computer Science,8.46,75.07,87.0,2,0,2,76,55,Placed
+S1256,Ishika Gupta,21,Female,Civil,9.12,80.78,57.0,2,0,2,90,62,Placed
+S1594,Rahul Reddy,20,Male,Electronics & Communication,8.57,77.2,79.0,4,0,0,79,65,Placed
+S1390,Diya Choudhury,20,Female,Civil,8.0,87.72,78.0,5,0,1,65,60,Placed
+S2343,Arav Sharma,20,Male,Civil,7.93,74.02,75.0,4,2,2,63,66,Placed
+S2214,Pranav Reddy,21,Male,Information Technology,9.51,92.36,83.0,1,0,1,85,64,Placed
+S1558,Nikhil Sharma,21,Male,Mechanical,7.59,74.71,67.0,3,1,1,82,75,Placed
+S2303,Kabir Sharma,23,Male,Computer Science,9.76,81.11,100.0,5,1,2,84,51,Placed
+S2157,Ishika Reddy,20,Female,Mechanical,8.33,71.13,76.0,4,1,0,73,56,Placed
+S1461,Aditi Joshi,21,Female,Information Technology,7.61,78.6,79.0,3,0,1,61,62,Not Placed
+S1724,Prisha Nair,22,Female,Civil,6.57,55.51,77.0,2,0,0,35,49,Not Placed
+S1002,Ananya Das,21,Female,Computer Science,7.29,70.01, 81 ,3,0,0,45,54,Not Placed
+S1145,Ishika Mehra,22,Female,Electronics & Communication,7.33,76.07,52.0,2,2,0,82,57,Not Placed
+S1502,Aarav Rao,21,Male,Computer Science,7.52,62.21,91.0,3,1,0,94,83,Placed
+S2357,Shruti Reddy,20,Female,Mechanical,7.86,91.69,88.0,5,2,0,73,55,Placed
+S1740,Vihaan Singh,21,Male,Computer Science,8.28,86.35,100.0,2,1,0,77,100,Placed
+S2400,Sneha Joshi,20,Female,Electronics & Communication,7.71,83.81,89.0,1,0,1,62,90,Placed
+S1732,Pranav Gupta,21,Male,Computer Science,7.3,76.51,84.0,3,0,3,31,52,Not Placed
+S1540,Neha Das,22,Female,Mechanical,7.38,58.47,62.0,1,1,1,54,76,Not Placed
+S1178,Aditya Mishra,19,Male,Electronics & Communication,7.78,85.29,66.0,2,0,0,64,68,Placed
+S2462,Aanya Sharma,21,Female,Civil,8.96,92.62,65.0,3,0,1,80,71,Placed
+S1698,Neha Chatterjee,21,Female,Computer Science,7.91,72.71,77.0,1,1,1,80,67,Placed
+S2452,Vihaan Sharma,20,Male,Mechanical,8.02,68.62,67.0,2,0,3,76,60,Placed
+S2058,Ishaan Rao,23,Male,Computer Science,7.26,55.82,68.0,4,0,2,52,55,Not Placed
+S1890,Aditi Sharma,20,Female,Computer Science,7.99,87.15,89.0,3,0,1,77,74,Placed
+S2320,Aniket Choudhury,21,Male,Civil,8.34,76.01,60.0,5,0,1,82,56,Placed
+S1008,Aditya Joshi,20,Male,Mechanical,8.72,84.69, 64 ,5,0,1,78,66,Placed
+S1008,Aditya Joshi,20,Male,Mechanical,8.72,84.69, 64 ,5,0,1,78,66,Placed
+S2253,Vihaan Sen,20,Male,Information Technology,6.97,69.99,78.0,3,0,1,72,72,Not Placed
+S1668,Prisha Das,20,Female,Information Technology,8.75,60.84,78.0,4,0,1,68,80,Placed
+S2173,Aarav Patel,22,Male,Computer Science,7.9,85.44,100.0,3,0,0,60,62,Placed
+S1358,Riya Singh,21,Female,Civil,7.6,78.77,78.0,3,0,0,79,79,Placed
+S1784,Rahul Sharma,21,Male,Computer Science,,87.59,79.0,3,1,0,81,64,Placed
+S1736,Kavya Verma,21,Female,Computer Science,7.35,69.29,70.0,2,0,1,74,54,Placed
+S1330,Prisha Choudhury,20,Female,Mechanical,9.97,89.66,74.0,5,0,0,76,72,Placed
+S2064,Prisha Gupta,21,Female,Computer Science,7.4,62.18,76.0,3,0,3,72,82,Placed
+S2161,Rahul Das,21,Male,Civil,7.52,73.44,77.0,3,0,0,88,30,Placed
+S2129,Siddharth Joshi,21,Male,Computer Science,8.14,86.85,93.0,5,0,2,76,73,Placed
+S1259,Rahul Mehra,20,Male,Electronics & Communication,8.38,81.49,73.0,5,2,1,98,62,Placed
+S2188,Aniket Mishra,20,Male,Computer Science,7.04,71.81,80.0,2,2,2,50,85,Placed
+S1373,Nikhil Rao,21,Male,Computer Science,8.93,,79.0,1,0,0,84,49,Placed
+S2115,Aditya Nair,21,Male,Information Technology,8.64,75.82,88.0,1,0,2,88,60,Placed
+S1941,Aditi Gupta,21,Female,Information Technology,8.19,76.7,81.0,3,0,2,75,60,Placed
+S1143,Pranav Verma,21,Male,Electronics & Communication,7.71,82.76,78.0,4,0,1,74,96,Placed
+S1526,Vikram Mishra,21,Male,Electronics & Communication,7.09,77.81,79.0,5,0,1,73,83,Placed
+S2150,Aniket Joshi,21,Male,Computer Science,8.73,95.21,80.0,5,0,2,70,57,Placed
+S2023,Aditya Chatterjee,22,Male,Civil,6.48,61.73,50.0,1,0,0,75,62,Not Placed
+S2133,Aditya Rao,20,Male,Mechanical,8.12,89.36,66.0,1,0,1,64,66,Placed
+S2439,Sanya Sen,21,Female,Civil,6.84,72.36,79.0,0,0,1,39,55,Not Placed
+S1441,Meera Choudhury,22,Female,Computer Science,8.12,69.46,67.0,2,0,1,83,81,Placed
+S1532,Aanya Mehra,21,Female,Computer Science,5.93,61.09,66.0,1,1,2,77,61,Not Placed
+S2215,Aniket Sen,23,Male,Computer Science,8.21,62.97,77.0,3,0,0,57,69,Placed
+S1227,Rohan Verma,22,Male,Electronics & Communication,8.82,79.54,86.0,3,1,1,93,76,Placed
+S1009,Riya Reddy,21,Female,Information Technology,5.61,61.9,72,2,1,1,52,59,Not Placed
+S1229,Aniket Kumar,22,Male,Civil,8.43,84.59,76.0,1,0,1,85,70,Placed
+S2432,Aditi Singh,22,Female,Computer Science,8.87,82.21,96.0,4,0,0,59,66,Placed
+S2313,Ishaan Joshi,23,Male,Computer Science,8.34,70.14,92.0,4,0,3,56,74,Placed
+S1213,Siddharth Sen,21,Male,Information Technology,5.78,67.32,77.0,0,1,0,46,90,Not Placed
+S1886,Aditya Nair,22,Male,Electronics & Communication,7.72,74.02,76.0,1,2,1,62,59,Placed
+S1080,Arav Das,22,Male,Information Technology,7.23,84.65, 100 ,5,1,3,63,61,Placed
+S1149,Ishika Nair,21,Female,Electronics & Communication,7.3,79.37,80.0,3,0,0,59,42,Not Placed
+S1815,Kavya Choudhury,21,Female,Information Technology,8.08,80.71,81.0,4,0,0,78,86,Placed
+S1919,Rahul Gupta,20,Male,Computer Science,7.08,67.15,90.0,0,0,0,46,69,Not Placed
+S2192,Sai Nair,22,Male,Electronics & Communication,9.67,82.43,87.0,5,0,2,79,47,Placed
+S1672,Arjun Sharma,20,Male,Information Technology,7.53,65.88,75.0,5,0,2,70,82,Placed
+S2168,Vikram Choudhury,21,Male,Mechanical,9.04,83.45,100.0,4,0,1,82,78,Placed
+S1556,Ishaan Mehra,21,Male,Information Technology,9.89,97.52,100.0,5,1,0,93,79,Placed
+S1923,Ishika Sharma,21,Female,Computer Science,7.2,67.59,65.0,2,0,1,61,57,Not Placed
+S1134,Neha Das,19,Female,Computer Science,7.2,76.33,60.0,0,1,0,69,53,Not Placed
+S2120,Rahul Mishra,22,Male,Electronics & Communication,7.73,85.68,76.0,3,0,1,77,63,Not Placed
+S1824,Sanya Verma,19,Female,Computer Science,7.56,64.7,60.0,4,0,0,82,61,Placed
+S1409,Meera Das,22,Female,Electronics & Communication,8.9,96.98,,2,0,2,94,80,Placed
+S1369,Tanvi Mishra,19,Female,Computer Science,7.96,84.11,81.0,1,0,4,69,48,Placed
+S1508,Ishaan Das,21,Male,Computer Science,8.07,79.04,88.0,2,0,0,76,67,Placed
+S2363,Diya Mehra,22,Female,Mechanical,8.32,100.0,99.0,5,1,0,76,59,Placed
+S1505,Pooja Mehra,21,Female,Information Technology,6.09,68.15,72.0,5,1,0,59,52,Placed
+S2348,Ishika Mehra,22,Female,Mechanical,7.93,75.96,77.0,5,2,1,76,62,Placed
+S1348,Sanya Reddy,22,Female,Computer Science,9.12,86.98,93.0,2,0,2,86,80,Placed
+S1387,Aniket Choudhury,20,Male,Computer Science,5.7,61.06,81.0,5,3,1,54,58,Placed
+S1001,Aanya Rao,21,Female,Computer Science,7.65,81.08,99%,1,0,0,90,74,Placed
+S1361,Diya Kumar,22,Female,Information Technology,7.15,69.88,86.0,5,0,1,53,79,Placed
+S1895,Meera Das,19,Female,Mechanical,8.67,85.97,93.0,5,0,0,72,42,Placed
+S1829,Ananya Nair,22,Female,Information Technology,6.63,63.77,84.0,0,0,2,65,72,Not Placed
+S2431,Pooja Joshi,20,Female,Computer Science,8.35,78.28,93.0,3,0,1,94,69,Placed
+S1476,Arav Choudhury,22,Male,Information Technology,8.36,79.7,68.0,3,1,1,68,82,Placed
+S2296,Tanvi Das,20,Female,Computer Science,9.2,93.59,100.0,3,0,0,97,57,Placed
+S1058,Pranav Joshi,21,Male,Computer Science,8.36,90.14,96%,3,2,0,77,83,Placed
+S1638,Diya Sen,21,Female,Electronics & Communication,6.41,71.97,83.0,5,0,1,60,76,Not Placed
+S2322,Riya Gupta,22,Female,Mechanical,8.58,83.53,55.0,2,2,1,69,30,Placed
+S2062,Arjun Rao,20,Male,Information Technology,,97.4,100.0,2,0,1,81,47,Placed
+S1969,Aditi Kumar,20,Female,Computer Science,6.04,71.24,89.0,4,0,1,38,57,Not Placed
+S1173,Kavya Sharma,21,Female,Information Technology,7.61,76.22,94.0,2,1,1,74,72,Placed
+S1451,Nikhil Rao,21,Male,Computer Science,8.59,73.87,97.0,1,0,1,96,47,Placed
+S1126,Diya Sen,22,Female,Computer Science,6.98,73.68,70.0,3,0,0,70,52,Not Placed
+S2435,Pranav Reddy,20,Male,Computer Science,8.97,81.81,85.0,3,0,1,78,58,Placed
+S1531,Ishaan Kumar,21,Male,Computer Science,9.11,78.49,83.0,3,0,0,78,74,Placed
+S1858,Ishika Reddy,21,Female,Computer Science,9.0,83.32,80.0,4,1,1,77,36,Placed
+S1714,Shruti Das,20,Female,Electronics & Communication,6.81,82.03,63.0,1,0,2,79,70,Placed
+S1091,Vikram Choudhury,21,Male,Civil,9.87,77.64,,3,0,1,91,58,Placed
+S2466,Aniket Patel,21,Male,Computer Science,7.53,79.41,90.0,4,0,0,82,68,Placed
+S1182,Aniket Singh,21,Male,Computer Science,7.13,75.67,64.0,0,0,0,68,44,Not Placed
+S1876,Vikram Mishra,23,Male,Electronics & Communication,8.26,80.65,70.0,5,0,0,51,69,Placed
+S2024,Ira Choudhury,22,Female,Information Technology,9.65,82.73,87.0,1,1,0,93,84,Placed
+S1787,Diya Rao,21,Female,Computer Science,8.88,88.45,100.0,5,0,1,78,61,Placed
+S1415,Ananya Sen,22,Female,Mechanical,5.13,50.0,49.0,3,0,2,30,71,Not Placed
+S1252,Siddharth Verma,23,Male,Computer Science,8.08,71.14,79.0,2,0,1,65,75,Placed
+S1070,Kabir Nair,20,Male,Computer Science,9.25,71.48,99%,5,0,0,67,76,Placed
+S1804,Pranav Patel,21,Male,Information Technology,5.81,57.25,32.0,1,1,1,54,45,Not Placed
+S1132,Rohan Das,21,Male,Mechanical,7.13,70.36,63.0,4,3,0,69,70,Placed
+S1301,Pooja Joshi,21,Female,Computer Science,7.97,73.13,85.0,5,2,0,57,56,Placed
+S2034,Prisha Singh,22,Female,Information Technology,7.22,64.3,72.0,1,0,0,43,72,Not Placed
+S1327,Tanvi Kumar,20,Female,Electronics & Communication,7.48,86.23,40.0,5,1,1,89,53,Not Placed
+S2480,Nikhil Reddy,21,Male,Mechanical,9.95,96.49,88.0,5,1,2,95,38,Placed
+S2125,Tanvi Nair,21,Female,Computer Science,6.3,61.52,96.0,3,0,0,74,87,Not Placed
+S1500,Arjun Chatterjee,21,Male,Computer Science,8.53,80.68,80.0,3,1,0,80,43,Placed
+S1342,Arav Verma,20,Male,Computer Science,7.66,71.48,45.0,2,1,1,95,56,Placed
+S1833,Meera Chatterjee,20,Female,Information Technology,6.94,72.69,66.0,1,0,1,82,73,Placed
+S1365,Vihaan Mehra,21,Male,Civil,8.22,74.58,78.0,5,0,3,86,62,Placed
+S1496,Meera Mishra,21,Female,Computer Science,8.23,61.62,70.0,5,2,1,86,67,Placed
+S2410,Prisha Chatterjee,21,Female,Information Technology,9.08,80.56,96.0,3,0,0,78,79,Placed
+S1339,Pranav Joshi,20,Male,Mechanical,7.21,68.4,67.0,5,0,1,73,78,Placed
+S1422,Aditya Kumar,20,Male,Information Technology,8.9,81.11,97.0,5,1,1,77,63,Placed
+S1165,Aniket Patel,22,Male,Mechanical,8.05,71.86,80.0,5,1,2,72,80,Placed
+S1029,Shruti Kumar,22,Female,Information Technology,7.94,62.46, 98 ,5,0,1,67,67,Placed
+S1517,Pranav Joshi,20,Male,Information Technology,7.33,82.22,74.0,2,0,2,71,63,Placed
+S1194,Aniket Chatterjee,22,Male,Electronics & Communication,10.0,91.54,100.0,4,0,0,87,57,Placed
+S1988,Sneha Choudhury,21,Female,Computer Science,8.15,79.83,88.0,3,1,0,71,61,Placed
+S2377,Sai Singh,21,Male,Computer Science,7.99,80.24,100.0,5,1,2,94,70,Placed
+S1946,Ananya Chatterjee,22,Female,Electronics & Communication,7.04,68.76,67.0,1,0,0,64,45,Not Placed
+S2376,Ira Mehra,20,Female,Information Technology,7.87,93.3,71.0,2,3,1,79,66,Placed
+S1170,Pooja Patel,22,Female,Mechanical,7.21,72.54,72.0,2,0,2,69,67,Placed
+S1168,Diya Choudhury,21,Female,Computer Science,8.11,76.59,90.0,4,2,3,69,77,Placed
+S1653,Tanvi Chatterjee,21,Female,Civil,8.31,92.18,89.0,0,2,0,82,71,Placed
+S1174,Rohan Verma,23,Male,Computer Science,5.81,59.36,87.0,5,0,0,52,52,Not Placed
+S1519,Arav Gupta,21,Male,Computer Science,8.24,82.32,90.0,1,0,4,79,58,Placed
+S2227,Pranav Sen,20,Male,Computer Science,7.06,65.15,74.0,0,0,0,79,84,Placed
+S2194,Ishika Verma,22,Female,Computer Science,7.82,77.22,67.0,1,0,2,60,65,Placed
+S1913,Rohan Sen,19,Male,Computer Science,6.24,72.89,72.0,2,0,1,69,72,Placed
+S1492,Aanya Chatterjee,21,Female,Computer Science,7.48,70.13,63.0,1,2,0,85,91,Placed
+S1954,Diya Das,21,Female,Information Technology,7.57,77.4,75.0,3,0,1,71,75,Not Placed
+S1074,Kabir Singh,20,Male,Information Technology,7.13,61.53, 66 ,3,1,1,50,70,Placed
+S2472,Pranav Reddy,21,Male,Civil,8.13,93.23,72.0,5,1,1,72,70,Placed
+S1588,Kabir Choudhury,22,Male,Information Technology,8.92,79.25,58.0,2,0,1,85,63,Placed
+S1751,Sneha Joshi,22,Female,Computer Science,7.91,72.12,55.0,1,0,3,63,59,Placed
+S1658,Sai Mehra,22,Male,Computer Science,7.13,64.72,80.0,0,1,2,45,69,Placed
+S1843,Riya Choudhury,21,Female,Computer Science,8.91,75.0,91.0,0,0,1,91,52,Placed
+S1235,Aniket Sen,20,Male,Computer Science,7.66,83.55,65.0,2,1,1,64,61,Placed
+S1733,Arjun Nair,21,Male,Computer Science,6.97,,53.0,3,1,1,70,43,Placed
+S1215,Shruti Kumar,21,Female,Computer Science,8.21,79.64,88.0,3,0,0,77,65,Placed
+S1163,Aditi Das,20,Female,Computer Science,8.93,80.9,83.0,3,0,0,100,52,Placed
+S1133,Tanvi Gupta,20,Female,Civil,7.57,74.39,82.0,2,0,2,77,74,Placed
+S2160,Ishaan Sharma,21,Male,Computer Science,7.94,66.35,54.0,4,1,1,91,76,Placed
+S1223,Ishika Verma,21,Female,Information Technology,5.97,71.34,40.0,0,1,0,44,51,Not Placed
+S2241,Ira Mishra,21,Female,Civil,6.56,76.89,90.0,2,0,0,66,62,Not Placed
+S1935,Sanya Patel,22,Female,Electronics & Communication,7.57,,70.0,1,0,0,87,70,Not Placed
+S1186,Diya Nair,22,Female,Electronics & Communication,7.63,70.07,84.0,2,0,1,56,64,Placed
+S1042,Ananya Das,21,Female,Electronics & Communication,8.07,94.8,74,5,0,0,93,82,Placed
+S1693,Ananya Mehra,20,Female,Information Technology,9.08,93.03,74.0,4,0,2,91,68,Placed
+S1109,Ishaan Verma,21,Male,Computer Science,8.99,67.13,100.0,2,1,0,95,52,Placed
+S1039,Diya Mishra,20,Female,Computer Science,8.34,69.48,100,3,0,1,90,59,Placed
+S1569,Arjun Singh,21,Male,Information Technology,7.42,73.45,81.0,5,1,1,61,65,Not Placed
+S2010,Sai Joshi,20,Male,Computer Science,5.1,52.75,64.0,2,0,4,69,68,Not Placed
+S2282,Meera Das,21,Female,Civil,9.16,89.35,74.0,3,0,4,76,72,Placed
+S2457,Pranav Mehra,22,Male,Electronics & Communication,7.7,87.74,61.0,2,0,0,69,58,Placed
+S1484,Aanya Choudhury,22,Female,Mechanical,10.0,99.1,79.0,3,0,1,84,72,Placed
+S1469,Shruti Mishra,20,Female,Information Technology,7.8,77.08,100.0,4,0,3,75,76,Placed
+S1891,Neha Rao,20,Female,Computer Science,6.76,77.59,57.0,4,0,2,62,67,Not Placed
+S1948,Neha Gupta,21,Female,Computer Science,8.95,82.09,93.0,5,0,1,81,60,Placed
+S1025,Riya Rao,23,Female,Information Technology,9.83,99.89,100%,5,1,3,79,84,Placed
+S2025,Vikram Singh,20,Male,Electronics & Communication,8.49,87.33,76.0,4,2,0,68,72,Placed
+S2206,Rohan Reddy,21,Male,Computer Science,7.94,82.96,85.0,1,1,1,96,62,Placed
+S1069,Riya Kumar,22,Female,Computer Science,8.29,76.85,98,4,1,1,56,86,Placed
+S1885,Rohan Sen,22,Male,Information Technology,7.24,72.31,53.0,2,0,1,84,72,Not Placed
+S2280,Ishaan Singh,20,Male,Information Technology,9.13,93.54,88.0,2,2,0,78,60,Placed
+S1367,Shruti Choudhury,21,Female,Mechanical,8.04,67.29,58.0,4,0,4,72,63,Placed
+S1506,Rohan Singh,23,Male,Computer Science,7.78,80.72,82.0,5,0,0,63,48,Placed
+S1851,Aditi Sharma,23,Female,Electronics & Communication,8.63,85.12,64.0,2,0,2,77,65,Placed
+S2331,Aniket Das,22,Male,Electronics & Communication,7.82,81.44,90.0,4,1,0,79,48,Placed
+S1384,Arav Mehra,21,Male,Electronics & Communication,8.53,74.72,88.0,3,0,3,79,62,Placed
+S1735,Sneha Sen,23,Female,Electronics & Communication,9.33,87.91,84.0,2,0,0,99,64,Placed
+S1718,Rohan Kumar,21,Male,Computer Science,8.71,87.87,96.0,3,0,0,90,55,Placed
+S2351,Rohan Chatterjee,22,Male,Civil,,77.5,61.0,2,1,1,72,78,Placed
+S1455,Pooja Sharma,22,Female,Computer Science,7.95,87.52,82.0,3,1,0,89,48,Placed
+S1265,Sai Das,20,Male,Information Technology,7.53,74.87,78.0,4,1,2,86,72,Placed
+S1076,Ishika Mehra,21,Female,Electronics & Communication,6.09,63.34,67%,2,0,0,65,56,Not Placed
+S1915,Meera Chatterjee,20,Female,Information Technology,8.83,76.22,86.0,2,1,1,88,67,Placed
+S1233,Meera Sen,22,Female,Electronics & Communication,9.06,74.88,85.0,2,2,0,70,53,Placed
+S1445,Aditi Das,20,Female,Information Technology,8.54,85.01,75.0,4,0,1,66,48,Placed
+S1396,Aditya Nair,23,Male,Computer Science,8.29,66.12,91.0,4,1,0,73,40,Placed
+S1177,Vikram Das,21,Male,Electronics & Communication,9.27,70.62,82.0,2,0,2,73,68,Placed
+S2326,Ishaan Sharma,20,Male,Computer Science,7.46,72.83,69.0,1,0,1,69,66,Not Placed
+S2417,Pooja Chatterjee,21,Female,Information Technology,7.4,80.53,96.0,5,0,0,77,69,Placed
+S2048,Kabir Kumar,21,Male,Electronics & Communication,9.52,93.11,87.0,4,0,1,62,48,Placed
+S1596,Sanya Sen,21,Female,Mechanical,8.12,69.11,79.0,3,0,0,77,66,Not Placed
+S1062,Diya Singh,21,Female,Electronics & Communication,7.86,85.91, 51 ,0,0,1,91,77,Not Placed
+S1873,Aditi Das,21,Female,Electronics & Communication,6.83,79.69,45.0,2,2,4,60,67,Placed
+S2132,Meera Joshi,22,Female,Electronics & Communication,9.32,87.94,64.0,5,0,0,91,65,Placed
+S2422,Pranav Patel,21,Male,Computer Science,8.47,72.21,94.0,5,1,2,81,45,Placed
+S1279,Sanya Reddy,21,Female,Computer Science,10.0,80.13,100.0,4,0,1,82,54,Placed
+S1037,Siddharth Nair,21,Male,Information Technology,7.86,95.37,87%,5,2,4,71,76,Placed
+S1663,Pranav Mehra,21,Male,Computer Science,7.76,71.32,56.0,1,0,0,76,82,Not Placed
+S2367,Aditi Sen,21,Female,Electronics & Communication,6.64,76.24,57.0,3,0,0,74,74,Not Placed
+S2099,Rohan Mehra,21,Male,Electronics & Communication,8.05,91.87,59.0,2,0,4,83,76,Placed
+S1978,Rohan Reddy,21,Male,Computer Science,8.57,67.23,39.0,1,0,0,81,61,Placed
+S1739,Sanya Chatterjee,22,Female,Information Technology,7.96,80.76,93.0,2,2,3,70,68,Placed
+S1192,Nikhil Nair,22,Male,Electronics & Communication,7.66,66.58,70.0,3,1,1,75,72,Placed
+S1920,Vikram Singh,22,Male,Electronics & Communication,6.77,56.15,73.0,2,0,0,68,60,Placed
+S1457,Prisha Joshi,21,Female,Computer Science,8.34,85.53,74.0,2,0,1,73,77,Placed
+S1676,Nikhil Choudhury,21,Male,Electronics & Communication,7.24,72.0,79.0,3,1,1,58,69,Placed
+S1761,Riya Das,20,Female,Electronics & Communication,6.64,77.79,67.0,0,1,1,50,60,Not Placed
+S2446,Aarav Mehra,22,Male,Electronics & Communication,8.79,93.91,98.0,2,0,0,91,65,Placed
+S1729,Vikram Choudhury,21,Male,Computer Science,5.59,70.52,97.0,5,0,1,52,85,Placed
+S1413,Vihaan Sen,21,Male,Information Technology,8.34,79.97,88.0,5,3,0,80,58,Placed
+S1826,Riya Nair,22,Female,Electronics & Communication,8.81,74.96,97.0,5,1,1,68,63,Placed
+S1617,Nikhil Kumar,22,Male,Mechanical,8.23,71.06,74.0,0,0,0,88,52,Not Placed
+S1115,Aarav Das,22,Male,Information Technology,5.79,83.37,78.0,4,0,0,65,68,Not Placed
+S1418,Aditi Nair,21,Female,Electronics & Communication,8.16,64.53,45.0,3,2,1,85,48,Placed
+S2444,Sanya Choudhury,21,Female,Information Technology,7.83,89.63,87.0,5,0,1,79,53,Placed
+S1970,Arav Sharma,22,Male,Computer Science,7.29,71.89,78.0,3,2,1,65,64,Placed
+S1605,Prisha Nair,22,Female,Mechanical,7.96,71.08,93.0,5,0,0,68,63,Placed
+S2450,Arav Singh,20,Male,Computer Science,5.95,76.23,59.0,2,0,1,53,74,Not Placed
+S1090,Ira Mehra,20,Female,Civil,9.11,72.47,72,1,0,0,87,83,Placed
+S1849,Vihaan Sen,21,Male,Information Technology,8.46,68.05,100.0,3,1,0,72,59,Placed
+S2158,Rahul Kumar,21,Male,Computer Science,8.08,87.37,92.0,3,0,1,75,70,Placed
+S2449,Rohan Patel,21,Male,Computer Science,7.79,81.27,75.0,3,1,1,92,75,Placed
+S1754,Riya Verma,22,Female,Computer Science,10.0,82.86,79.0,3,0,0,94,64,Placed
+S1499,Diya Mehra,22,Female,Electronics & Communication,8.61,81.73,73.0,0,2,3,88,66,Placed
+S1012,Amit Choudhury,19,Male,Computer Science,6.76,81.79,75,2,0,3,43,65,Placed
+S1397,Arjun Mehra,22,Male,Civil,8.2,72.29,73.0,4,1,1,66,63,Placed
+S1285,Sai Mishra,22,Male,Mechanical,7.56,62.93,66.0,0,0,0,63,68,Not Placed
+S2067,Sneha Chatterjee,21,Female,Electronics & Communication,5.74,58.92,,2,1,0,68,63,Not Placed
+S1691,Vikram Joshi,20,Male,Electronics & Communication,7.21,67.5,54.0,1,0,0,79,65,Not Placed
+S2244,Kabir Verma,20,Male,Mechanical,5.42,50.0,52.0,0,0,2,49,83,Not Placed
+S2419,Aniket Sharma,20,Male,Information Technology,7.6,81.11,84.0,5,1,0,79,57,Placed
+S1690,Ishika Sen,22,Female,Mechanical,7.1,71.83,79.0,1,1,1,100,50,Placed
+S1852,Arav Nair,20,Male,Computer Science,8.55,76.23,100.0,5,0,0,99,57,Placed
+S1160,Sneha Kumar,20,Female,Mechanical,7.27,65.99,70.0,4,0,1,87,68,Not Placed
+S1896,Sanya Reddy,21,Female,Computer Science,5.81,69.96,73.0,2,0,2,53,76,Not Placed
+S2203,Aarav Sen,21,Male,Electronics & Communication,8.45,84.83,86.0,4,0,2,61,84,Placed
+S1258,Aditya Mishra,21,Male,Electronics & Communication,8.46,86.11,66.0,5,1,1,78,77,Placed
+S1336,Aniket Nair,20,Male,Computer Science,7.72,75.71,100.0,3,0,1,55,92,Placed
+S2423,Vikram Patel,21,Male,Computer Science,7.36,71.14,54.0,4,0,0,61,49,Not Placed
+S2040,Shruti Choudhury,21,Female,Computer Science,5.06,70.09,78.0,2,0,0,46,44,Not Placed
+S1516,Pooja Verma,20,Female,Mechanical,8.89,84.77,81.0,2,1,0,73,71,Placed
+S2016,Aditya Singh,21,Male,Mechanical,5.53,65.92,65.0,2,1,1,47,68,Not Placed
+S1769,Kabir Joshi,20,Male,Computer Science,8.06,74.99,90.0,3,0,1,65,58,Placed
+S2332,Sai Gupta,21,Male,Information Technology,8.38,87.13,78.0,4,0,0,79,40,Placed
+S1762,Prisha Singh,21,Female,Computer Science,6.43,76.25,73.0,0,0,0,57,67,Not Placed
+S2114,Siddharth Joshi,22,Male,Electronics & Communication,7.4,75.83,30.0,2,1,3,63,79,Not Placed
+S1522,Aniket Singh,22,Male,Information Technology,7.47,78.9,90.0,3,0,1,67,60,Placed
+S1023,Aditi Joshi,21,Female,Computer Science,8.76,94.06, 87 ,5,1,3,74,65,Placed
+S1357,Rohan Nair,20,Male,Computer Science,7.01,88.46,77.0,3,1,1,49,60,Placed
+S2287,Siddharth Patel,21,Male,Information Technology,8.46,80.27,87.0,3,0,0,88,75,Placed
+S1341,Arav Mishra,21,Male,Electronics & Communication,9.55,,68.0,1,2,2,81,60,Placed
+S1432,Siddharth Sharma,21,Male,Computer Science,6.6,70.68,86.0,1,0,0,70,36,Placed
+S1474,Aanya Choudhury,19,Female,Mechanical,8.11,80.99,53.0,2,0,1,63,64,Placed
+S1218,Amit Patel,21,Male,Electronics & Communication,7.41,69.28,78.0,1,1,1,67,57,Placed
+S1912,Sanya Singh,21,Female,Civil,9.83,93.3,96.0,5,1,0,84,64,Placed
+S2218,Aarav Mishra,21,Male,Mechanical,8.16,92.39,58.0,5,0,1,81,80,Not Placed
+S2012,Vihaan Verma,19,Male,Information Technology,7.96,75.09,76.0,3,2,0,81,45,Placed
+S2474,Pranav Kumar,21,Male,Computer Science,8.2,75.31,76.0,3,0,1,67,60,Not Placed
+S1094,Aanya Das,22,Female,Mechanical,7.06,86.77,66%,0,0,3,49,45,Not Placed
+S2009,Shruti Mehra,22,Female,Electronics & Communication,6.36,70.35,81.0,3,0,2,70,83,Not Placed
+S2071,Aditi Kumar,21,Female,Civil,6.17,50.0,48.0,1,1,0,53,58,Not Placed
+S2093,Nikhil Patel,22,Male,Civil,6.51,68.9,71.0,2,0,1,65,62,Not Placed
+S1697,Diya Chatterjee,20,Female,Information Technology,6.03,59.57,56.0,3,0,2,58,57,Not Placed
+S1997,Rahul Das,22,Male,Computer Science,8.05,71.18,71.0,2,2,1,90,74,Placed
+S1154,Nikhil Joshi,21,Male,Electronics & Communication,6.83,64.36,63.0,2,1,1,69,58,Not Placed
+S2100,Diya Sen,22,Female,Information Technology,8.04,66.91,87.0,3,1,1,77,54,Placed
+S2315,Aniket Das,20,Male,Mechanical,6.68,80.6,92.0,4,1,1,71,78,Placed
+S1013,Shruti Gupta,45,Female,Electronics & Communication,8.13,78.5,59%,4,0,2,65,81,Placed
+S1790,Vikram Singh,20,Male,Civil,7.14,94.55,61.0,2,0,1,100,58,Placed
+S1581,Vikram Reddy,21,Male,Electronics & Communication,7.67,67.19,80.0,1,1,2,48,82,Not Placed
+S1704,Sneha Reddy,19,Female,Mechanical,7.56,85.38,82.0,0,0,0,100,78,Placed
+S2274,Arav Nair,21,Male,Information Technology,8.14,78.72,100.0,2,1,1,65,71,Placed
+S1488,Diya Joshi,22,Female,Electronics & Communication,7.25,64.27,71.0,3,3,0,58,74,Placed
+S1560,Rahul Mehra,21,Male,Computer Science,9.99,86.3,94.0,5,0,3,74,56,Placed
+S1802,Neha Patel,23,Female,Mechanical,7.76,72.53,69.0,5,0,0,80,61,Placed
+S1513,Ananya Choudhury,21,Female,Computer Science,10.0,88.53,81.0,3,2,0,99,76,Placed
+S1634,Aditi Reddy,21,Female,Civil,6.78,69.77,63.0,4,0,2,62,63,Not Placed
+S2122,Rohan Singh,21,Male,Information Technology,7.29,65.23,72.0,3,0,0,61,68,Placed
+S2353,Ananya Mishra,22,Female,Information Technology,6.95,67.07,,2,1,1,72,54,Placed
+S1791,Arav Sen,20,Male,Electronics & Communication,7.54,85.52,69.0,4,1,0,47,72,Not Placed
+S1117,Sanya Das,22,Female,Computer Science,6.07,58.5,82.0,1,0,0,65,53,Not Placed
+S1741,Sanya Singh,21,Female,Computer Science,8.45,91.96,90.0,1,0,0,87,52,Placed
+S2082,Ananya Sen,21,Female,Computer Science,7.02,74.27,91.0,1,1,0,76,53,Placed
+S1831,Ananya Chatterjee,21,Female,Electronics & Communication,,92.31,45.0,2,1,1,61,72,Placed
+S1120,Meera Sen,21,Female,Computer Science,9.8,82.17,96.0,5,0,0,79,79,Placed
+S1657,Aarav Patel,21,Male,Information Technology,9.22,84.26,74.0,3,0,1,100,59,Placed
+S1636,Arav Reddy,21,Male,Computer Science,8.49,69.54,64.0,2,2,2,92,61,Placed
+S1370,Nikhil Choudhury,21,Male,Information Technology,8.15,80.24,71.0,3,1,1,73,57,Placed
+S1269,Amit Verma,23,Male,Mechanical,7.22,70.64,72.0,0,0,0,74,80,Placed
+S1656,Kabir Choudhury,21,Male,Information Technology,7.65,76.87,100.0,5,1,1,68,82,Placed
+S1936,Diya Mehra,21,Female,Electronics & Communication,8.16,84.96,81.0,3,1,0,71,39,Placed
+S1823,Aarav Joshi,21,Male,Mechanical,6.08,57.86,65.0,3,0,1,52,67,Not Placed
+S1867,Shruti Joshi,20,Female,Computer Science,8.42,85.02,83.0,5,1,1,100,48,Placed
+S1047,Aanya Nair,21,Female,Civil,8.63,77.54, 69 ,3,0,2,98,62,Placed
+S2306,Ishika Mishra,21,Female,Computer Science,7.86,84.31,69.0,3,0,1,58,88,Placed
+S1992,Pranav Mishra,20,Male,Computer Science,8.05,71.53,96.0,3,2,1,90,78,Placed
+S1877,Ishaan Chatterjee,22,Male,Computer Science,6.93,72.9,73.0,3,0,2,87,43,Placed
+S1774,Amit Patel,20,Male,Computer Science,8.4,75.12,73.0,5,1,0,71,46,Placed
+S1015,Tanvi Reddy,21,Female,Computer Science,7.4,79.59,64,2,3,1,59,61,Placed
+S1005,Aditya Choudhury,20,Male,Computer Science,9.0,100.0, 100 ,5,1,1,69,46,Placed
+S2004,Rahul Rao,20,Male,Electronics & Communication,8.75,75.94,69.0,4,1,0,85,61,Placed
+S2317,Kavya Mehra,20,Female,Computer Science,9.1,91.45,89.0,4,0,1,60,57,Placed
+S1264,Nikhil Patel,21,Male,Mechanical,7.28,78.84,60.0,2,1,1,69,74,Placed
+S2197,Ishaan Kumar,21,Male,Computer Science,8.21,88.4,85.0,1,0,0,89,66,Placed
+S2385,Sneha Gupta,21,Female,Electronics & Communication,7.94,77.57,76.0,5,1,0,99,57,Not Placed
+S1444,Aditya Sharma,21,Male,Computer Science,6.87,75.65,75.0,2,0,0,45,65,Placed
+S2003,Ishaan Singh,21,Male,Electronics & Communication,8.52,85.31,64.0,5,0,0,65,69,Placed
+S2078,Ishaan Joshi,22,Male,Information Technology,8.27,70.97,72.0,4,2,2,67,53,Placed
+S1838,Aanya Mehra,20,Female,Computer Science,7.18,68.34,85.0,2,1,3,70,69,Placed
+S2355,Arav Singh,20,Male,Electronics & Communication,7.54,89.36,100.0,4,0,0,61,67,Placed
+S1305,Pooja Verma,19,Female,Civil,7.96,63.22,81.0,0,0,2,91,56,Placed
+S2245,Sai Mishra,22,Male,Computer Science,6.65,72.44,76.0,0,1,0,66,69,Not Placed
+S1314,Aditi Sharma,21,Female,Computer Science,6.35,74.31,61.0,1,0,0,51,76,Not Placed
+S1150,Rahul Das,21,Male,Electronics & Communication,9.46,,69.0,3,0,0,100,60,Placed
+S2149,Rohan Reddy,22,Male,Electronics & Communication,7.78,66.8,54.0,3,0,1,82,49,Not Placed
+S1575,Arjun Singh,21,Male,Mechanical,7.12,66.44,74.0,4,2,0,52,56,Placed
+S1051,Siddharth Das,21,Male,Electronics & Communication,6.85,71.49,56,2,0,3,69,63,Not Placed
+S2270,Meera Sharma,21,Female,Computer Science,6.69,63.99,81.0,2,0,3,74,76,Placed
+S1727,Pranav Nair,21,Male,Computer Science,6.99,80.39,88.0,1,0,0,74,86,Placed
+S1834,Sanya Sharma,21,Female,Computer Science,8.41,79.58,80.0,2,0,1,86,86,Placed
+S2116,Sai Nair,19,Male,Mechanical,6.23,50.0,48.0,0,0,0,82,81,Not Placed
+S1471,Nikhil Gupta,21,Male,Information Technology,6.89,76.02,71.0,2,0,2,47,80,Not Placed
+S1972,Kabir Mishra,20,Male,Information Technology,9.51,95.0,75.0,3,0,1,73,70,Placed
+S1654,Ira Rao,20,Female,Mechanical,7.22,69.38,57.0,2,0,1,46,65,Not Placed
+S1400,Tanvi Sharma,21,Female,Electronics & Communication,9.56,93.78,92.0,4,0,1,69,75,Placed
+S1512,Meera Singh,22,Female,Computer Science,8.01,87.65,92.0,4,0,1,59,54,Placed
+S1321,Meera Kumar,21,Female,Mechanical,7.5,86.55,43.0,1,0,0,72,65,Placed
+S1020,Neha Mehra,20,Female,Information Technology,6.62,, 72 ,0,0,1,71,63,Placed
+S1685,Aditya Kumar,21,Male,Information Technology,6.37,58.23,83.0,0,1,1,90,70,Placed
+S1036,Arav Choudhury,22,Male,Civil,8.34,80.75,57,3,0,0,66,65,Placed
+S1903,Ishaan Mishra,21,Male,Information Technology,6.84,74.79,73.0,4,1,2,65,73,Placed
+S1828,Shruti Reddy,22,Female,Mechanical,8.18,82.23,78.0,2,1,1,67,38,Placed
+S2360,Vihaan Mishra,19,Male,Computer Science,7.88,,66.0,3,3,0,64,58,Placed
+S1408,Sneha Sharma,20,Female,Information Technology,9.59,84.56,89.0,2,0,0,64,66,Placed
+S1921,Sanya Patel,21,Female,Computer Science,7.76,74.5,96.0,2,0,4,58,44,Placed
+S1538,Aarav Sharma,21,Male,Information Technology,7.11,74.23,78.0,2,0,0,57,71,Not Placed
+S1759,Aditya Nair,21,Male,Computer Science,6.23,76.89,80.0,2,0,1,70,77,Placed
+S2063,Shruti Mishra,21,Female,Mechanical,5.54,57.76,79.0,2,1,2,44,67,Placed
+S1246,Shruti Mehra,21,Female,Information Technology,7.04,74.88,65.0,2,0,3,52,48,Not Placed
+S2128,Ishaan Patel,21,Male,Electronics & Communication,8.13,78.42,83.0,5,0,1,70,68,Placed
+S1785,Amit Gupta,21,Male,Electronics & Communication,6.54,67.69,73.0,1,0,1,70,61,Not Placed
+S1490,Aarav Reddy,22,Male,Civil,8.29,75.73,69.0,2,0,1,79,64,Placed
+S1155,Kavya Singh,21,Female,Civil,6.56,55.26,52.0,1,1,0,65,66,Not Placed
+S1962,Nikhil Verma,23,Male,Computer Science,7.46,70.35,81.0,1,0,1,81,76,Placed
+S1854,Arav Reddy,21,Male,Information Technology,7.63,74.36,68.0,2,0,3,50,77,Placed
+S1626,Arjun Gupta,21,Male,Information Technology,7.88,85.03,93.0,1,1,3,78,60,Placed
+S1686,Sneha Rao,21,Female,Computer Science,10.0,82.05,81.0,4,2,1,80,75,Placed
+S1570,Sanya Reddy,21,Female,Electronics & Communication,8.42,72.25,71.0,4,0,0,48,77,Placed
+S2442,Ananya Chatterjee,20,Female,Information Technology,7.02,78.17,66.0,2,2,1,53,77,Placed
+S1018,Aanya Singh,20,Female,Electronics & Communication,8.95,94.3,87,4,0,0,70,74,Placed
+S1128,Ishika Verma,21,Female,Computer Science,7.38,77.99,74.0,5,0,3,83,50,Placed
+S2489,Kabir Das,21,Male,Civil,8.78,79.28,92.0,4,0,0,65,61,Placed
+S1928,Ira Singh,21,Female,Information Technology,7.18,76.04,81.0,2,1,0,60,86,Placed
+S1981,Kavya Sharma,21,Female,Civil,7.75,67.32,68.0,5,0,1,52,69,Not Placed
+S2485,Ishaan Chatterjee,21,Male,Electronics & Communication,8.46,67.48,76.0,5,1,1,77,81,Placed
+S1191,Aarav Kumar,21,Male,Electronics & Communication,7.18,60.88,70.0,5,0,0,63,68,Not Placed
+S2140,Rohan Reddy,21,Male,Electronics & Communication,8.45,79.19,82.0,2,0,2,79,51,Placed
+S1993,Aniket Rao,23,Male,Information Technology,8.17,85.92,87.0,5,0,1,84,75,Placed
+S2479,Aanya Reddy,22,Female,Electronics & Communication,7.66,84.15,89.0,5,2,3,72,77,Placed
+S2266,Aditi Mishra,20,Female,Electronics & Communication,7.95,75.11,78.0,4,0,0,54,66,Not Placed
+S1607,Aditi Rao,21,Female,Computer Science,8.13,81.97,86.0,1,0,1,83,63,Placed
+S1181,Sanya Das,21,Female,Information Technology,8.29,71.02,100.0,1,0,0,84,67,Placed
+S1302,Arjun Das,20,Male,Computer Science,9.71,81.41,86.0,2,0,1,90,50,Placed
+S1497,Sneha Joshi,19,Female,Electronics & Communication,8.55,80.38,83.0,1,1,0,86,100,Placed
+S2346,Meera Singh,20,Female,Electronics & Communication,8.18,80.69,99.0,5,0,0,67,71,Placed
+S2271,Kabir Nair,22,Male,Electronics & Communication,7.55,88.14,65.0,2,0,0,69,47,Placed
+S2254,Nikhil Chatterjee,20,Male,Computer Science,7.81,76.8,68.0,0,0,0,55,73,Not Placed
+S1518,Kavya Singh,23,Female,Civil,5.92,75.36,61.0,0,0,3,74,66,Not Placed
+S2070,Siddharth Choudhury,21,Male,Computer Science,10.0,100.0,,4,2,3,100,72,Placed
+S1477,Neha Kumar,22,Female,Computer Science,5.69,69.42,59.0,0,0,2,51,69,Not Placed
+S1158,Pranav Nair,23,Male,Electronics & Communication,7.47,76.04,74.0,1,0,0,91,49,Not Placed
+S2196,Vikram Reddy,20,Male,Mechanical,8.02,66.83,77.0,2,0,2,100,80,Placed
+S1017,Tanvi Choudhury,21,Female,Electronics & Communication,8.13,80.78, 77 ,2,0,0,77,75,Placed
+S2073,Vihaan Rao,21,Male,Mechanical,6.76,55.4,63.0,3,1,3,57,64,Not Placed
+S1547,Sanya Mishra,20,Female,Electronics & Communication,8.86,94.42,63.0,3,0,1,95,38,Placed
+S1659,Prisha Mishra,21,Female,Electronics & Communication,7.25,81.88,34.0,4,0,1,65,50,Not Placed
+S2240,Rohan Singh,21,Male,Computer Science,7.21,80.68,87.0,3,1,0,65,70,Not Placed
+S2020,Amit Singh,23,Male,Information Technology,8.4,85.18,86.0,5,0,1,88,58,Placed
+S2272,Ishaan Mishra,20,Male,Mechanical,,66.1,51.0,5,0,0,59,43,Not Placed
+S1960,Amit Verma,21,Male,Computer Science,8.83,96.44,85.0,3,1,1,72,56,Placed
+S2425,Aanya Das,22,Female,Information Technology,6.21,64.58,63.0,1,0,0,49,65,Not Placed
+S1284,Nikhil Patel,21,Male,Computer Science,7.14,63.96,100.0,3,0,1,69,65,Placed
+S1798,Arav Patel,21,Male,Computer Science,7.02,66.54,72.0,5,1,1,53,67,Placed
+S1226,Tanvi Das,20,Female,Civil,8.96,75.78,74.0,5,1,2,84,74,Placed
+S1027,Ishika Singh,21,Female,Computer Science,9.86,89.0,82,3,0,0,100,80,Placed
+S1438,Sneha Das,21,Female,Computer Science,9.04,94.36,77.0,2,0,0,93,66,Placed
+S2473,Aarav Patel,21,Male,Mechanical,5.11,70.21,40.0,1,0,0,38,59,Not Placed
+S1230,Aarav Das,21,Male,Computer Science,5.43,71.36,61.0,3,0,0,43,73,Not Placed
+S1038,Meera Patel,22,Female,Computer Science,7.63,64.94, 93 ,4,0,0,49,76,Placed
+S1750,Siddharth Sharma,19,Male,Mechanical,7.66,72.98,76.0,4,0,1,58,85,Placed
+S2046,Rahul Reddy,22,Male,Civil,6.41,60.54,55.0,0,0,1,51,61,Not Placed
+S1470,Arjun Patel,21,Male,Computer Science,6.3,73.41,79.0,4,0,0,66,88,Placed
+S2294,Pooja Singh,22,Female,Mechanical,8.17,90.68,79.0,4,1,0,74,74,Placed
+S2488,Aniket Sen,20,Male,Electronics & Communication,7.69,81.45,78.0,3,1,2,91,51,Placed
+S1688,Amit Singh,21,Male,Mechanical,7.07,84.87,60.0,1,2,2,52,54,Placed
+S2394,Neha Sharma,21,Female,Computer Science,7.71,65.6,71.0,3,3,0,94,60,Placed
+S1640,Rahul Kumar,20,Male,Civil,8.2,79.86,91.0,1,0,1,63,65,Placed
+S2310,Pranav Kumar,20,Male,Civil,9.2,87.82,90.0,5,0,4,81,68,Placed
+S2219,Diya Mishra,20,Female,Information Technology,7.79,59.45,96.0,3,0,0,72,66,Placed
+S2159,Kavya Nair,22,Female,Computer Science,7.48,85.1,84.0,1,0,0,52,37,Not Placed
+S2458,Vikram Gupta,21,Male,Computer Science,8.49,78.61,77.0,2,0,0,70,62,Placed
+S2379,Aditya Singh,20,Male,Mechanical,7.57,87.3,62.0,3,0,1,71,65,Placed
+S1801,Aniket Nair,21,Male,Information Technology,6.35,63.63,72.0,0,2,2,64,54,Placed
+S1161,Rohan Choudhury,21,Male,Mechanical,6.99,72.61,77.0,1,2,0,78,71,Placed
+S1957,Rahul Mehra,20,Male,Electronics & Communication,8.81,82.45,68.0,5,1,1,78,69,Placed
+S2187,Amit Mehra,21,Male,Computer Science,8.11,64.98,96.0,3,0,0,71,95,Placed
+S1822,Meera Joshi,21,Female,Computer Science,7.84,90.53,82.0,2,1,1,99,60,Placed
+S2286,Shruti Sen,21,Female,Information Technology,6.8,77.28,87.0,5,0,1,67,80,Placed
+S1878,Aniket Patel,21,Male,Computer Science,9.56,84.2,85.0,1,1,0,71,74,Placed
+S1914,Vihaan Choudhury,22,Male,Computer Science,9.01,85.63,87.0,5,1,2,83,53,Placed
+S1153,Diya Chatterjee,19,Female,Mechanical,7.62,82.92,80.0,2,2,1,80,79,Placed
+S2389,Sai Gupta,21,Male,Computer Science,6.73,84.93,83.0,1,1,4,64,43,Placed
+S1510,Pranav Patel,21,Male,Computer Science,8.56,75.89,83.0,5,0,0,78,69,Placed
+S2136,Siddharth Patel,21,Male,Mechanical,6.99,78.2,51.0,2,1,0,52,71,Not Placed
+S2251,Rahul Das,20,Male,Mechanical,7.19,66.96,75.0,4,0,3,81,65,Not Placed
+S2273,Aniket Chatterjee,20,Male,Electronics & Communication,10.0,86.76,82.0,3,0,2,71,83,Placed
+S1104,Arav Mishra,21,Male,Computer Science,8.65,59.11,100.0,3,0,1,58,49,Placed
+S1587,Riya Kumar,20,Female,Mechanical,7.27,72.48,48.0,3,0,0,81,60,Not Placed
+S2344,Nikhil Verma,21,Male,Civil,8.63,81.36,72.0,3,1,1,81,68,Placed
+S2144,Arjun Singh,22,Male,Mechanical,6.98,68.83,73.0,2,1,2,71,89,Placed
+S1054,Sanya Joshi,20,Female,Electronics & Communication,7.64,72.58,63,4,0,1,80,71,Not Placed
+S1152,Aditi Sharma,21,Female,Civil,7.29,60.98,74.0,2,1,0,61,67,Not Placed
+S1404,Aditi Kumar,19,Female,Electronics & Communication,7.37,71.78,76.0,2,0,0,60,64,Not Placed
+S2470,Diya Patel,21,Female,Computer Science,,75.72,51.0,4,0,1,60,77,Not Placed
+S1208,Siddharth Nair,19,Male,Mechanical,8.66,62.68,76.0,5,0,0,79,66,Placed
+S2433,Amit Verma,20,Male,Computer Science,9.12,80.36,91.0,2,0,1,94,70,Placed
+S2123,Pranav Sen,22,Male,Electronics & Communication,9.16,99.92,73.0,3,1,3,91,74,Placed
+S2334,Aniket Sen,21,Male,Electronics & Communication,8.36,88.33,81.0,4,1,2,68,46,Placed
+S1009,Riya Reddy,21,Female,Information Technology,5.61,61.9,72,2,1,1,52,59,Not Placed
+S2015,Nikhil Reddy,21,Male,Computer Science,9.03,74.83,87.0,4,0,1,63,66,Placed
+S2359,Rahul Joshi,22,Male,Information Technology,7.11,79.33,74.0,1,0,1,44,71,Not Placed
+S2061,Nikhil Kumar,20,Male,Information Technology,8.61,79.61,97.0,5,1,2,93,61,Placed
+S1453,Aditya Chatterjee,20,Male,Information Technology,6.87,73.0,77.0,3,0,1,58,54,Not Placed
+S1254,Kavya Reddy,22,Female,Information Technology,8.11,92.73,88.0,5,1,0,79,55,Placed
+S1897,Siddharth Choudhury,21,Male,Information Technology,7.65,77.95,78.0,1,0,3,79,46,Placed
+S2324,Aniket Joshi,21,Male,Computer Science,9.84,92.07,99.0,5,0,2,95,78,Placed
+S1881,Prisha Mehra,22,Female,Information Technology,7.47,77.62,78.0,3,0,2,81,59,Placed
+S2429,Sai Choudhury,22,Male,Computer Science,7.2,78.62,91.0,5,3,3,79,51,Placed
+S1624,Aditya Singh,22,Male,Computer Science,5.94,73.69,63.0,2,2,1,53,38,Not Placed
+S1346,Amit Nair,22,Male,Information Technology,15.0,63.09,80.0,3,0,0,72,54,Not Placed
+S2302,Meera Kumar,21,Female,Computer Science,10.0,82.2,100.0,5,1,1,89,71,Placed
+S1263,Aniket Kumar,20,Male,Computer Science,5.64,66.64,50.0,0,0,0,40,78,Not Placed
+S1151,Meera Singh,23,Female,Computer Science,9.5,83.09,78.0,1,0,1,87,43,Placed
+S1473,Sneha Choudhury,21,Female,Information Technology,6.87,67.99,79.0,5,1,0,64,79,Not Placed
+S1641,Aditi Patel,20,Female,Electronics & Communication,7.4,82.13,85.0,2,0,0,75,62,Not Placed
+S2500,Ananya Joshi,20,Female,Mechanical,8.73,72.49,66.0,4,1,1,82,43,Placed
+S2426,Sai Mehra,21,Male,Computer Science,7.39,72.49,89.0,5,1,2,67,86,Placed
+S1551,Prisha Mishra,21,Female,Information Technology,7.68,86.42,72.0,5,0,1,71,66,Placed
+S1929,Prisha Mishra,22,Female,Mechanical,9.21,77.25,92.0,5,3,1,78,61,Placed
+S1489,Riya Mehra,20,Female,Computer Science,8.03,86.68,78.0,5,0,1,94,68,Placed
+S2372,Kabir Choudhury,20,Male,Information Technology,6.96,57.48,65.0,3,1,3,66,63,Not Placed
+S2172,Diya Patel,19,Female,Computer Science,8.13,65.53,91.0,2,0,0,92,81,Placed
+S1147,Riya Mehra,22,Female,Computer Science,7.36,75.96,90.0,3,1,0,50,80,Placed
+S1403,Vikram Choudhury,21,Male,Electronics & Communication,8.13,69.27,86.0,3,0,2,69,66,Placed
+S1955,Ishika Chatterjee,23,Female,Computer Science,,70.91,94.0,3,0,0,77,59,Placed
+S2421,Arav Chatterjee,21,Male,Civil,7.38,78.72,79.0,3,3,0,52,39,Placed
+S1660,Ishaan Das,21,Male,Computer Science,5.78,75.31,63.0,2,0,1,48,70,Not Placed
+S1464,Ira Gupta,22,Female,Information Technology,7.06,66.41,69.0,1,0,1,47,49,Not Placed
+S1187,Pranav Joshi,20,Male,Mechanical,8.27,75.83,74.0,3,0,1,75,60,Placed
+S2148,Aanya Joshi,20,Female,Mechanical,8.24,83.52,77.0,5,0,0,100,80,Placed
+S2225,Shruti Sharma,22,Female,Information Technology,7.13,67.22,67.0,2,0,0,65,50,Not Placed
+S1609,Pooja Choudhury,23,Female,Computer Science,6.85,75.37,67.0,2,1,1,55,69,Not Placed
+S1144,Kabir Kumar,20,Male,Information Technology,8.63,84.83,100.0,2,0,1,87,74,Placed
+S1752,Sanya Chatterjee,23,Female,Mechanical,8.04,74.52,59.0,3,0,0,79,76,Not Placed
+S1982,Aditi Chatterjee,21,Female,Mechanical,6.69,65.86,73.0,3,2,1,57,65,Not Placed
+S1198,Aniket Mehra,20,Male,Computer Science,8.76,77.52,85.0,3,0,0,88,65,Placed
+S1884,Pranav Reddy,22,Male,Computer Science,8.09,73.35,94.0,2,0,1,58,53,Placed
+S1280,Meera Nair,21,Female,Information Technology,7.2,79.87,64.0,3,1,0,70,79,Placed
+S1294,Meera Choudhury,22,Female,Computer Science,8.74,92.45,100.0,3,0,2,89,70,Placed
+S2380,Ishaan Sharma,22,Male,Electronics & Communication,6.86,72.05,74.0,5,1,0,83,82,Placed
+S1401,Ananya Singh,22,Female,Mechanical,10.0,83.84,70.0,3,0,0,100,45,Placed
+S1123,Siddharth Rao,21,Male,Computer Science,,69.41,80.0,5,0,1,56,50,Placed
+S2208,Arav Sharma,19,Male,Computer Science,8.45,70.21,85.0,5,1,0,73,73,Placed
+S1203,Aditya Choudhury,22,Male,Mechanical,6.34,72.22,53.0,5,1,0,63,61,Not Placed
+S1836,Aanya Gupta,21,Female,Electronics & Communication,6.73,59.56,67.0,4,0,0,61,58,Not Placed
+S1247,Aditya Das,21,Male,Computer Science,8.4,84.79,82.0,5,1,2,89,39,Placed
+S2495,Aditya Verma,21,Male,Electronics & Communication,8.41,72.78,55.0,3,1,0,65,79,Placed
+S2424,Aarav Joshi,21,Male,Computer Science,8.53,64.66,79.0,2,1,0,78,66,Placed
+S2154,Rahul Das,21,Male,Information Technology,7.34,74.21,71.0,2,1,1,72,78,Placed
+S1385,Arav Sen,22,Male,Mechanical,7.08,75.53,65.0,3,1,0,63,44,Not Placed
+S2487,Vihaan Verma,21,Male,Electronics & Communication,8.71,74.6,85.0,3,0,0,100,58,Placed
+S1855,Pooja Mehra,20,Female,Computer Science,6.21,71.1,88.0,2,1,0,65,75,Placed
+S1220,Shruti Chatterjee,20,Female,Computer Science,7.35,79.59,80.0,4,3,0,75,74,Placed
+S1642,Aarav Mishra,20,Male,Computer Science,9.23,86.48,83.0,5,0,1,89,57,Placed
+S1002,Ananya Das,21,Female,Computer Science,7.29,70.01, 81 ,3,0,0,45,54,Not Placed
+S1113,Aditi Verma,20,Female,Electronics & Communication,6.22,80.08,52.0,2,1,3,44,57,Not Placed
+S1699,Sai Verma,20,Male,Information Technology,9.94,85.8,94.0,3,0,3,90,56,Placed
+S2447,Ishika Rao,22,Female,Computer Science,7.11,70.11,77.0,4,0,1,54,63,Not Placed
+S1952,Pooja Joshi,21,Female,Computer Science,6.78,61.0,90.0,4,0,2,72,72,Placed
+S2498,Aniket Singh,20,Male,Information Technology,5.07,51.36,71.0,0,1,0,52,84,Not Placed
+S2292,Vikram Gupta,20,Male,Civil,6.55,72.54,58.0,2,0,0,31,66,Not Placed
+S2369,Arjun Patel,22,Male,Information Technology,8.6,71.91,98.0,2,3,1,70,50,Placed
+S1442,Aarav Reddy,21,Male,Civil,6.64,74.88,54.0,1,0,2,59,51,Not Placed
+S2137,Nikhil Chatterjee,20,Male,Mechanical,7.04,73.19,57.0,0,1,1,57,63,Not Placed
+S2257,Arav Mishra,21,Male,Computer Science,7.37,73.45,98.0,1,0,0,85,68,Not Placed
+S1664,Riya Rao,21,Female,Computer Science,6.08,70.14,66.0,0,1,3,49,61,Not Placed
+S2388,Vikram Mehra,21,Male,Information Technology,7.82,68.26,99.0,1,0,0,100,77,Placed
+S2258,Neha Gupta,21,Female,Electronics & Communication,6.52,80.37,54.0,3,3,4,97,65,Placed
+S2347,Vihaan Patel,21,Male,Information Technology,7.14,66.23,86.0,1,0,2,70,68,Not Placed
+S1318,Pranav Gupta,22,Male,Mechanical,8.79,86.35,91.0,5,1,1,66,56,Placed
+S1649,Siddharth Kumar,21,Male,Information Technology,6.8,78.46,83.0,3,0,1,63,60,Placed
+S1710,Amit Rao,21,Male,Information Technology,8.76,93.3,100.0,3,0,3,70,53,Placed
+S2283,Arjun Mishra,20,Male,Information Technology,7.64,72.73,82.0,0,0,0,58,57,Placed
+S1973,Siddharth Sen,21,Male,Computer Science,6.63,74.54,67.0,1,0,1,64,65,Not Placed
+S1628,Ishaan Rao,21,Male,Electronics & Communication,7.92,79.01,83.0,1,0,0,85,52,Placed
+S1633,Sai Choudhury,22,Male,Mechanical,6.31,64.31,59.0,1,1,0,68,59,Not Placed
+S2307,Aniket Nair,23,Male,Mechanical,8.37,,88.0,2,0,1,75,59,Placed
+S2249,Meera Chatterjee,21,Female,Computer Science,7.76,69.68,81.0,4,0,3,67,75,Placed
+S2477,Pranav Chatterjee,22,Male,Information Technology,8.32,81.53,73.0,5,1,0,85,58,Placed
+S2255,Aditya Reddy,21,Male,Civil,7.41,73.75,65.0,1,0,1,67,77,Placed
+S2399,Kavya Patel,21,Female,Information Technology,6.94,69.13,76.0,1,1,0,68,54,Not Placed
+S1796,Vikram Joshi,21,Male,Information Technology,7.2,69.83,93.0,5,0,0,80,54,Placed
+S1646,Aarav Sharma,22,Male,Mechanical,7.03,73.17,62.0,3,0,1,51,54,Not Placed
+S2013,Aarav Singh,21,Male,Mechanical,7.61,75.01,76.0,2,2,0,74,52,Placed
+S1557,Prisha Choudhury,21,Female,Information Technology,7.52,69.09,84.0,3,0,0,75,61,Placed
+S1682,Aditi Gupta,19,Female,Computer Science,,70.45,76.0,1,0,1,80,100,Placed
+S1578,Neha Choudhury,19,Female,Electronics & Communication,7.73,85.91,69.0,3,0,0,43,55,Not Placed
+S2110,Sai Singh,20,Male,Computer Science,6.74,60.98,68.0,1,1,1,61,51,Placed
+S2267,Amit Choudhury,20,Male,Civil,6.92,73.56,80.0,5,0,0,76,61,Not Placed
+S2184,Aarav Mishra,21,Male,Information Technology,6.54,75.17,70.0,1,0,2,61,60,Not Placed
+S1525,Ishaan Rao,20,Male,Information Technology,8.6,91.93,100.0,5,1,1,61,49,Placed
+S2060,Ananya Mishra,21,Female,Electronics & Communication,5.15,64.56,54.0,3,1,2,54,68,Not Placed
+S1541,Rahul Choudhury,21,Male,Electronics & Communication,8.52,88.83,75.0,1,0,4,68,43,Placed
+S2195,Ishaan Sharma,21,Male,Computer Science,5.0,62.1,47.0,1,2,0,38,55,Not Placed
+S1749,Riya Kumar,21,Female,Information Technology,8.78,78.35,61.0,5,0,2,90,46,Placed
+S2402,Pooja Nair,21,Female,Electronics & Communication,6.75,72.66,92.0,3,0,0,57,56,Placed
+S1485,Amit Choudhury,20,Male,Computer Science,7.34,77.6,69.0,4,0,1,76,59,Not Placed
+S1096,Pranav Sen,20,Male,Information Technology,8.21,83.09,83,1,1,0,68,93,Placed
+S2021,Rahul Verma,22,Male,Computer Science,7.82,74.04,65.0,3,0,0,99,69,Placed
+S1564,Vihaan Choudhury,22,Male,Mechanical,6.05,66.37,77.0,4,0,1,53,94,Not Placed
+S2265,Shruti Joshi,23,Female,Information Technology,8.32,84.98,90.0,4,1,0,65,61,Placed
+S1743,Meera Patel,20,Female,Information Technology,5.0,64.11,43.0,1,0,0,32,59,Not Placed
+S1864,Vikram Singh,20,Male,Computer Science,6.45,64.36,69.0,2,1,1,79,83,Placed
+S1892,Arjun Mehra,21,Male,Civil,7.33,67.86,77.0,3,1,1,50,62,Placed
+S2039,Aarav Verma,23,Male,Computer Science,8.84,75.67,89.0,1,0,2,65,60,Placed
+S1207,Ishika Mishra,21,Female,Mechanical,6.7,76.13,59.0,0,1,0,45,51,Not Placed
+S1393,Kavya Reddy,21,Female,Civil,8.77,87.33,76.0,4,0,0,72,69,Placed
+S1795,Neha Joshi,21,Female,Computer Science,9.28,84.28,100.0,5,2,1,70,54,Placed
+S1871,Aanya Patel,21,Female,Electronics & Communication,8.8,100.0,60.0,2,0,0,90,72,Placed
+S1398,Shruti Das,21,Female,Civil,9.53,87.41,83.0,1,0,0,78,79,Placed
+S1767,Sai Nair,21,Male,Computer Science,8.33,88.65,80.0,3,3,0,93,66,Placed
+S2392,Ananya Rao,21,Female,Computer Science,5.8,67.3,53.0,1,0,1,41,75,Not Placed
+S2242,Riya Das,22,Female,Mechanical,8.12,73.55,66.0,3,0,0,57,68,Not Placed
+S2029,Rohan Patel,20,Male,Mechanical,6.62,61.31,42.0,0,0,0,64,61,Not Placed
+S1643,Nikhil Patel,20,Male,Electronics & Communication,6.33,69.06,59.0,1,0,1,66,71,Not Placed
+S1613,Sanya Gupta,21,Female,Computer Science,6.22,77.64,82.0,0,0,1,50,54,Not Placed
+S1961,Sanya Kumar,22,Female,Electronics & Communication,8.15,81.58,92.0,3,0,3,73,65,Placed
+S1726,Sai Reddy,21,Male,Computer Science,6.86,66.01,84.0,1,0,1,57,41,Not Placed
+S1684,Rohan Choudhury,20,Male,Information Technology,6.53,70.05,78.0,2,0,1,48,64,Not Placed
+S1099,Rohan Mishra,21,Male,Computer Science,8.55,76.66,99,4,0,2,100,56,Placed
+S1805,Vikram Chatterjee,21,Male,Information Technology,,97.99,100.0,5,0,0,83,62,Placed
+S1407,Riya Chatterjee,22,Female,Computer Science,8.77,82.12,90.0,5,0,2,93,55,Placed
+S1503,Aanya Verma,21,Female,Information Technology,5.82,59.61,47.0,3,1,3,52,73,Not Placed
+S2072,Riya Sen,19,Female,Electronics & Communication,9.46,78.76,76.0,3,1,1,68,85,Placed
+S2057,Ishika Chatterjee,20,Female,Electronics & Communication,8.25,70.6,79.0,1,0,1,80,61,Not Placed
+S1930,Sai Mishra,21,Male,Mechanical,6.87,76.84,68.0,5,1,1,34,46,Not Placed
+S1780,Ananya Singh,20,Female,Electronics & Communication,10.0,90.46,97.0,3,0,0,92,67,Placed
+S1201,Arjun Choudhury,20,Male,Computer Science,7.82,84.56,69.0,0,0,2,82,54,Placed
+S1135,Rahul Chatterjee,19,Male,Mechanical,10.0,80.46,84.0,4,0,1,100,62,Placed
+S2052,Pranav Gupta,21,Male,Electronics & Communication,8.05,77.61,66.0,5,1,3,63,45,Placed
+S1041,Pooja Choudhury,22,Female,Computer Science,8.14,76.34, 64 ,3,2,0,87,83,Placed
+S2018,Arav Chatterjee,22,Male,Information Technology,10.0,81.56,100.0,5,0,0,100,62,Placed
+S1231,Sneha Joshi,22,Female,Computer Science,8.09,75.59,85.0,3,2,2,56,78,Placed
+S1379,Ishika Singh,21,Female,Computer Science,7.65,79.13,,2,0,0,63,79,Not Placed
+S1289,Aanya Chatterjee,20,Female,Computer Science,6.72,78.25,87.0,4,1,3,44,60,Placed
+S1419,Ira Patel,22,Female,Civil,8.26,,74.0,3,1,2,57,50,Placed
+S1392,Pooja Sen,20,Female,Information Technology,8.37,73.55,100.0,2,0,1,83,72,Placed
+S1593,Sneha Sen,21,Female,Computer Science,7.58,73.14,75.0,5,1,0,55,59,Placed
+S2163,Aarav Sen,22,Male,Computer Science,6.22,58.72,80.0,2,0,1,78,57,Not Placed
+S2087,Aditi Gupta,21,Female,Information Technology,6.47,61.97,63.0,2,0,0,55,56,Not Placed
+S1648,Sneha Choudhury,21,Female,Computer Science,8.56,65.14,75.0,3,1,1,74,69,Placed
+S2153,Vikram Verma,21,Male,Electronics & Communication,5.09,56.25,61.0,0,1,2,57,56,Not Placed
+S2368,Sai Gupta,20,Male,Computer Science,9.13,79.45,84.0,5,1,1,100,52,Placed
+S1521,Vikram Mishra,20,Male,Mechanical,7.52,77.58,94.0,4,0,2,89,61,Placed
+S1065,Ira Nair,20,Female,Information Technology,7.62,75.73, 82 ,1,1,0,61,73,Placed
+S1015,Tanvi Reddy,21,Female,Computer Science,7.4,79.59,64,2,3,1,59,61,Placed
+S2181,Vihaan Gupta,21,Male,Mechanical,8.57,80.02,100.0,3,0,0,80,73,Placed
+S2065,Rohan Verma,22,Male,Information Technology,6.5,80.23,76.0,4,0,3,42,94,Placed
+S1493,Ishaan Mishra,20,Male,Computer Science,8.67,90.21,82.0,5,0,1,92,67,Placed
+S1380,Tanvi Mishra,21,Female,Information Technology,9.1,88.45,87.0,3,0,2,76,79,Placed
+S1188,Rohan Joshi,22,Male,Mechanical,8.42,78.16,83.0,5,1,3,73,71,Placed
+S1764,Sneha Das,20,Female,Mechanical,10.0,96.76,98.0,3,0,1,95,77,Placed
+S1217,Vikram Patel,21,Male,Electronics & Communication,7.8,66.8,79.0,3,2,0,67,64,Placed
+S1792,Aditi Mishra,22,Female,Information Technology,7.43,58.5,77.0,5,1,0,71,53,Placed
+S2077,Sai Sharma,21,Male,Information Technology,8.29,86.56,81.0,5,1,0,79,49,Placed
+S1879,Aarav Patel,20,Male,Electronics & Communication,5.42,65.84,63.0,1,0,0,61,87,Not Placed
+S1338,Tanvi Mishra,21,Female,Electronics & Communication,7.56,91.73,62.0,3,0,0,65,75,Not Placed
+S1720,Rohan Patel,22,Male,Computer Science,9.11,69.53,81.0,2,2,0,95,68,Placed
+S1296,Pooja Nair,21,Female,Mechanical,,71.12,68.0,4,1,1,49,64,Not Placed
+S2017,Aditi Mehra,19,Female,Civil,8.35,92.25,76.0,2,0,3,91,76,Placed
+S2276,Sai Sen,22,Male,Computer Science,8.69,98.07,100.0,3,0,2,83,56,Placed
+S1456,Vikram Patel,21,Male,Computer Science,7.96,77.84,98.0,5,2,0,72,51,Placed
+S1012,Amit Choudhury,19,Male,Computer Science,6.76,81.79,75,2,0,3,43,65,Placed
+S1816,Sanya Sen,21,Female,Computer Science,6.8,75.63,56.0,1,0,1,68,57,Not Placed
+S1270,Neha Gupta,21,Female,Mechanical,6.72,94.82,52.0,3,0,1,60,44,Not Placed
+S1996,Kavya Rao,19,Female,Computer Science,7.18,87.49,100.0,3,1,1,89,62,Placed
+S1202,Sneha Kumar,21,Female,Information Technology,6.32,61.37,67.0,4,0,0,71,64,Placed
+S1162,Aarav Mishra,21,Male,Civil,5.79,66.35,64.0,4,0,0,72,70,Not Placed
+S1730,Rohan Nair,21,Male,Electronics & Communication,7.71,76.08,71.0,5,0,0,60,64,Placed
+S1402,Arjun Rao,21,Male,Electronics & Communication,7.94,83.32,75.0,5,0,3,61,53,Placed
+S1703,Pranav Mishra,20,Male,Information Technology,7.95,76.42,89.0,5,0,0,78,68,Placed
+S2130,Aarav Singh,21,Male,Electronics & Communication,8.18,81.82,80.0,2,1,3,88,65,Placed
+S1566,Vikram Singh,20,Male,Information Technology,5.91,54.49,67.0,1,0,0,74,50,Not Placed
+S2414,Siddharth Mishra,19,Male,Computer Science,8.32,83.21,68.0,1,0,0,53,58,Placed
+S2022,Rahul Sen,22,Male,Computer Science,7.96,88.42,97.0,2,0,4,58,58,Placed
+S2026,Arav Mishra,21,Male,Computer Science,7.55,80.23,80.0,0,1,0,68,65,Placed
+S2412,Vikram Gupta,22,Male,Civil,9.33,73.89,58.0,3,2,3,100,75,Placed
+S2105,Kavya Sharma,21,Female,Computer Science,,87.76,67.0,3,1,1,66,79,Placed
+S1206,Aditya Mehra,21,Male,Civil,9.2,91.68,93.0,4,1,1,67,58,Placed
+S1035,Aanya Kumar,20,Female,Civil,9.3,69.5, 99 ,3,1,0,76,64,Placed
+S1776,Vikram Patel,21,Male,Computer Science,7.91,63.62,91.0,4,0,1,74,69,Placed
+S1509,Rohan Nair,23,Male,Computer Science,7.43,79.74,79.0,4,0,0,52,59,Not Placed
+S2491,Ananya Sen,22,Female,Information Technology,6.52,76.42,78.0,1,1,0,59,55,Placed
+S2391,Sai Mishra,21,Male,Civil,7.44,81.68,73.0,2,0,0,64,82,Placed
+S1092,Pooja Singh,22,Female,Electronics & Communication,8.52,80.33, 98 ,5,0,1,65,49,Placed
+S2364,Riya Sharma,22,Female,Information Technology,8.75,76.93,98.0,3,0,1,69,55,Placed
+S1898,Pooja Choudhury,21,Female,Electronics & Communication,8.39,92.28,70.0,3,0,0,94,68,Placed
+S1565,Vihaan Singh,20,Male,Electronics & Communication,10.0,79.45,85.0,5,0,1,90,51,Placed
+S2370,Vihaan Singh,21,Male,Information Technology,5.18,66.68,92.0,2,0,3,58,64,Not Placed
+S1777,Vikram Rao,22,Male,Computer Science,8.12,84.56,100.0,4,0,1,84,84,Placed
+S1242,Ishika Verma,22,Female,Computer Science,8.33,,95.0,2,0,0,87,66,Placed
+S1014,Rohan Patel,22,Male,Computer Science,6.83,71.6, 70 ,1,0,0,75,85,Placed
+S1316,Aditi Singh,21,Female,Electronics & Communication,7.49,60.33,54.0,2,2,0,91,60,Placed
+S1601,Vikram Mishra,19,Male,Civil,7.15,,62.0,2,0,0,59,52,Not Placed
+S1388,Aniket Verma,23,Male,Mechanical,6.98,82.21,53.0,2,0,2,71,77,Not Placed
+S2298,Neha Reddy,22,Female,Computer Science,7.76,70.45,87.0,2,2,0,62,55,Placed
+S1167,Nikhil Singh,22,Male,Civil,7.45,84.44,87.0,5,0,2,55,79,Placed
+S1841,Aditi Mishra,21,Female,Electronics & Communication,8.41,86.95,85.0,5,0,1,82,67,Placed
+S1021,Sanya Patel,21,Female,Information Technology,8.65,90.26,82,2,0,3,81,69,Placed
+S1647,Vihaan Rao,21,Male,Information Technology,7.07,72.72,73.0,3,3,1,79,54,Placed
+S2155,Amit Reddy,21,Male,Computer Science,7.22,64.66,84.0,1,0,1,52,59,Not Placed
+S1832,Prisha Mishra,20,Female,Computer Science,,89.07,100.0,5,0,1,93,66,Placed
+S2268,Arav Chatterjee,21,Male,Computer Science,7.13,53.87,82.0,0,0,1,78,60,Placed
+S1563,Kabir Patel,20,Male,Computer Science,6.91,79.54,75.0,2,0,1,68,64,Not Placed
+S2476,Aniket Mishra,20,Male,Computer Science,8.35,83.91,68.0,3,2,3,75,64,Placed
+S1687,Aarav Rao,22,Male,Computer Science,6.43,76.17,71.0,5,0,1,52,73,Placed
+S1958,Siddharth Sen,20,Male,Mechanical,6.77,63.05,80.0,1,1,0,55,68,Placed
+S1190,Sneha Sharma,21,Female,Computer Science,8.86,68.56,86.0,5,0,1,67,59,Placed
+S1976,Aditi Mehra,21,Female,Civil,9.48,85.28,96.0,2,1,1,68,59,Placed
+S1700,Nikhil Choudhury,23,Male,Mechanical,8.13,80.89,65.0,4,1,1,95,61,Placed
+S1511,Meera Gupta,20,Female,Computer Science,7.86,81.0,90.0,2,0,1,80,57,Placed
+S2083,Aniket Rao,20,Male,Computer Science,7.14,58.31,87.0,3,2,0,58,64,Placed
+S1475,Arjun Patel,20,Male,Computer Science,7.46,67.68,73.0,2,0,1,75,41,Not Placed
+S1857,Aniket Choudhury,21,Male,Computer Science,9.1,81.12,85.0,4,0,1,86,74,Placed
+S1748,Ishaan Reddy,20,Male,Computer Science,7.44,71.7,74.0,4,0,2,76,81,Placed
+S1253,Vihaan Patel,21,Male,Electronics & Communication,6.21,64.86,61.0,1,2,0,91,51,Placed
+S1022,Aanya Mishra,21,Female,Information Technology,7.86,68.02,86%,4,0,0,79,68,Placed
+S2338,Neha Chatterjee,22,Female,Information Technology,9.05,89.17,94.0,2,0,0,80,52,Placed
+S1460,Shruti Kumar,20,Female,Electronics & Communication,5.58,50.0,68.0,4,0,0,56,63,Not Placed
+S2185,Rohan Kumar,20,Male,Computer Science,8.16,83.4,67.0,0,0,0,75,74,Placed
+S1277,Shruti Gupta,21,Female,Mechanical,9.61,96.7,90.0,5,0,1,100,64,Placed
+S1956,Sanya Patel,21,Female,Information Technology,6.69,83.93,67.0,3,0,4,75,64,Placed
+S2216,Aanya Joshi,21,Female,Civil,7.68,64.93,77.0,2,0,0,94,75,Not Placed
+S1386,Prisha Chatterjee,20,Female,Computer Science,7.64,82.14,84.0,4,0,0,69,73,Placed
+S1806,Aarav Rao,22,Male,Civil,8.85,89.41,70.0,2,0,1,72,54,Placed
+S2438,Kavya Singh,22,Female,Computer Science,6.82,71.17,63.0,4,2,2,69,60,Placed
+S1344,Aanya Gupta,21,Female,Civil,7.3,72.05,67.0,1,2,0,67,56,Not Placed
+S1770,Sanya Kumar,22,Female,Electronics & Communication,9.78,86.15,75.0,3,1,0,93,62,Placed
+S2333,Sanya Mehra,21,Female,Computer Science,7.61,76.71,85.0,2,1,2,35,56,Placed
+S1131,Ishika Singh,21,Female,Electronics & Communication,6.39,60.61,68.0,0,0,3,58,82,Not Placed
+S1872,Ishika Gupta,21,Female,Computer Science,8.07,77.28,88.0,5,1,0,91,48,Placed
+S2124,Meera Nair,21,Female,Electronics & Communication,8.27,71.78,100.0,1,3,0,72,57,Placed
+S2397,Diya Mehra,21,Female,Computer Science,9.0,74.56,93.0,1,1,0,75,81,Placed
+S1088,Pooja Gupta,21,Female,Mechanical,8.7,70.28,77%,4,1,0,80,67,Placed
+S2483,Arjun Kumar,22,Male,Information Technology,7.28,66.39,94.0,3,0,0,66,30,Not Placed
+S1331,Arjun Verma,19,Male,Mechanical,8.69,79.15,75.0,5,0,1,52,50,Placed
+S2239,Rohan Mehra,22,Male,Computer Science,6.88,64.59,53.0,4,0,0,72,79,Not Placed
+S1467,Vikram Kumar,21,Male,Electronics & Communication,8.19,79.79,73.0,0,0,1,77,50,Placed
+S1122,Aanya Rao,21,Female,Electronics & Communication,8.43,93.61,71.0,2,1,0,74,51,Placed
+S2045,Sanya Mishra,22,Female,Information Technology,7.52,83.56,91.0,2,1,1,63,96,Placed
+S2096,Neha Reddy,21,Female,Civil,9.63,,90.0,3,0,2,96,57,Placed
+S2131,Aditi Verma,22,Female,Information Technology,7.85,71.58,80.0,2,0,1,74,59,Placed
+S2295,Aniket Singh,23,Male,Mechanical,8.05,83.53,54.0,2,0,1,84,72,Not Placed
+S1861,Kabir Patel,20,Male,Mechanical,7.57,87.06,50.0,2,1,2,80,58,Placed
+S2460,Arjun Choudhury,23,Male,Information Technology,9.04,82.66,89.0,3,0,0,96,85,Placed
+S2127,Arav Kumar,21,Male,Computer Science,7.49,64.66,76.0,1,0,1,49,61,Not Placed
